@@ -1,0 +1,196 @@
+{
+  "id": "pnWfEXbg8",
+  "type": "ComponentNode",
+  "name": "Service Card",
+  "$parentId": "sn7IXw6X9",
+  "$variants": [
+    {
+      "id": "kX0WO1tMA",
+      "name": "Default"
+    }
+  ],
+  "variables": [
+    {
+      "id": "IG0IlKaSk",
+      "name": "Title",
+      "type": "string",
+      "initialValue": "Brand Identity Systems",
+      "optional": false
+    },
+    {
+      "id": "l7Itdsp24",
+      "name": "Detail",
+      "type": "string",
+      "initialValue": "Bridging execution with structured administrative oversight, timeline management, and stakeholder coordination for seamless project delivery.",
+      "optional": false,
+      "fallbackValue": "initialValue"
+    },
+    {
+      "type": "string",
+      "name": "Number",
+      "initialValue": "1",
+      "id": "w6BRTl7jr"
+    }
+  ],
+  "$control__IG0IlKaSk": "Brand Identity Systems",
+  "$control__l7Itdsp24": "Bridging execution with structured administrative oversight, timeline management, and stakeholder coordination for seamless project delivery.",
+  "$control__w6BRTl7jr": "1",
+  "children": [
+    {
+      "id": "kX0WO1tMA",
+      "type": "FrameNode",
+      "name": "Default",
+      "$groundNodeId": "kX0WO1tMA",
+      "$isPrimary": true,
+      "$scopeId": "pnWfEXbg8",
+      "fill": "var(--token-48742e59-fa66-4eca-b44d-ebc21e2e4d9b)",
+      "gap": "28px",
+      "height": "auto",
+      "layout": "stack",
+      "overflow": "clip",
+      "padding": "24px",
+      "paddingBottom": "24px",
+      "paddingLeft": "24px",
+      "paddingRight": "24px",
+      "paddingTop": "24px",
+      "radius": "8px",
+      "radiusBottomLeft": "8px",
+      "radiusBottomRight": "8px",
+      "radiusTopLeft": "8px",
+      "radiusTopRight": "8px",
+      "stackAlignment": "start",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "360px",
+      "children": [
+        {
+          "id": "q8tUJtAyf",
+          "type": "RichTextNode",
+          "name": "Number",
+          "$groundNodeId": "kX0WO1tMA",
+          "$scopeId": "pnWfEXbg8",
+          "textStylePreset": "ZnJPhsShG",
+          "height": "auto",
+          "position": "relative",
+          "tag": "p",
+          "text": {
+            "type": "reference",
+            "id": "w6BRTl7jr",
+            "providerId": "pnWfEXbg8"
+          },
+          "width": "1fr",
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "DOMppMbv8",
+          "type": "FrameNode",
+          "name": "Service Content",
+          "$groundNodeId": "kX0WO1tMA",
+          "$scopeId": "pnWfEXbg8",
+          "gap": "10px",
+          "height": "auto",
+          "layout": "stack",
+          "overflow": "clip",
+          "padding": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "paddingTop": "0px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "tEhsuxEcT",
+              "type": "RichTextNode",
+              "name": "Service Title",
+              "$groundNodeId": "kX0WO1tMA",
+              "$scopeId": "pnWfEXbg8",
+              "fontName": "Inter",
+              "fontSize": "22px",
+              "fontStyle": "normal",
+              "fontWeight": 700,
+              "letterSpacing": "-0.6px",
+              "lineHeight": "1.1em",
+              "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+              "height": "auto",
+              "position": "relative",
+              "tag": "p",
+              "text": {
+                "type": "reference",
+                "id": "IG0IlKaSk",
+                "providerId": "pnWfEXbg8"
+              },
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "WKsOPykyL",
+              "type": "RichTextNode",
+              "name": "Service Detail",
+              "$groundNodeId": "kX0WO1tMA",
+              "$scopeId": "pnWfEXbg8",
+              "fontSize": "14px",
+              "lineHeight": "1.55em",
+              "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+              "height": "auto",
+              "position": "relative",
+              "tag": "p",
+              "text": {
+                "type": "reference",
+                "id": "l7Itdsp24",
+                "providerId": "pnWfEXbg8"
+              },
+              "textWrap": "balance",
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 200
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

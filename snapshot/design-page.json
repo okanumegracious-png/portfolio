@@ -1,0 +1,3748 @@
+{
+  "id": "yHxwX_gQU",
+  "type": "DesignPageNode",
+  "name": "Design",
+  "$parentId": "sn7IXw6X9",
+  "children": [
+    {
+      "id": "vEu06lP_X",
+      "type": "FrameNode",
+      "name": "Okanu Gracious Portfolio",
+      "$groundNodeId": "vEu06lP_X",
+      "$scopeId": "yHxwX_gQU",
+      "fill": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)",
+      "gap": "0px",
+      "height": "2642px",
+      "layout": "stack",
+      "overflow": "visible",
+      "padding": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "paddingRight": "0px",
+      "paddingTop": "0px",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "width": "1200px",
+      "children": [
+        {
+          "id": "eqPzPnpYu",
+          "type": "FrameNode",
+          "name": "Introduction",
+          "$groundNodeId": "vEu06lP_X",
+          "$scopeId": "yHxwX_gQU",
+          "gap": "54px",
+          "height": "auto",
+          "layout": "stack",
+          "overflow": "clip",
+          "padding": "38px 56px 110px 56px",
+          "paddingBottom": "110px",
+          "paddingLeft": "56px",
+          "paddingRight": "56px",
+          "paddingTop": "38px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1088px",
+          "children": [
+            {
+              "id": "PGycT4vlZ",
+              "type": "FrameNode",
+              "name": "Identity Bar",
+              "$groundNodeId": "vEu06lP_X",
+              "$scopeId": "yHxwX_gQU",
+              "height": "auto",
+              "layout": "stack",
+              "overflow": "visible",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "stackAlignment": "center",
+              "stackDirection": "horizontal",
+              "stackDistribution": "space-between",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "d3BHGo6PV",
+                  "type": "RichTextNode",
+                  "name": "Okanu Gracious",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "fontName": "Inter",
+                  "fontSize": "13px",
+                  "fontStyle": "normal",
+                  "fontWeight": 700,
+                  "letterSpacing": "0px",
+                  "lineHeight": "1.35em",
+                  "openTypeFontFeatures": {
+                    "blwf": "on",
+                    "cv03": "on",
+                    "cv04": "on",
+                    "cv09": "on",
+                    "cv11": "on"
+                  },
+                  "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Okanu Gracious",
+                  "width": "auto",
+                  "children": [
+                    {
+                      "id": "v:d3BHGo6PV:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "fontName": "Inter",
+                      "fontSize": "13px",
+                      "fontStyle": "normal",
+                      "fontWeight": 700,
+                      "letterSpacing": "0px",
+                      "lineHeight": "1.35em",
+                      "openTypeFontFeatures": {
+                        "blwf": "on",
+                        "cv03": "on",
+                        "cv04": "on",
+                        "cv09": "on",
+                        "cv11": "on"
+                      },
+                      "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                      "children": [
+                        {
+                          "id": "v:d3BHGo6PV:n1",
+                          "type": "TextRun",
+                          "text": "Okanu Gracious",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "fontName": "Inter",
+                          "fontSize": "13px",
+                          "fontStyle": "normal",
+                          "fontWeight": 700,
+                          "letterSpacing": "0px",
+                          "openTypeFontFeatures": {
+                            "blwf": "on",
+                            "cv03": "on",
+                            "cv04": "on",
+                            "cv09": "on",
+                            "cv11": "on"
+                          },
+                          "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "UZ3WbqK3b",
+                  "type": "RichTextNode",
+                  "name": "Discipline",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "textStylePreset": "ZnJPhsShG",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Graphic Designer / Brand Identity",
+                  "width": "auto",
+                  "children": [
+                    {
+                      "id": "v:UZ3WbqK3b:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textStylePreset": "ZnJPhsShG",
+                      "children": [
+                        {
+                          "id": "v:UZ3WbqK3b:n1",
+                          "type": "TextRun",
+                          "text": "Graphic Designer / Brand Identity",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "eh3C7sFFC",
+              "type": "FrameNode",
+              "name": "Introduction Copy",
+              "$groundNodeId": "vEu06lP_X",
+              "$scopeId": "yHxwX_gQU",
+              "gap": "28px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "950px",
+              "overflow": "clip",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "f5X7f31lU",
+                  "type": "RichTextNode",
+                  "name": "Portfolio Label",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "textStylePreset": "ZnJPhsShG",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Independent designer — 2026",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:f5X7f31lU:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textStylePreset": "ZnJPhsShG",
+                      "children": [
+                        {
+                          "id": "v:f5X7f31lU:n1",
+                          "type": "TextRun",
+                          "text": "Independent designer — 2026",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "bi6tSa8rK",
+                  "type": "RichTextNode",
+                  "name": "Portfolio Statement",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "textAlignment": "start",
+                  "textStylePreset": "euFZRJPAm",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "h1",
+                  "text": "Okanu Gracious — Strategic Brand Identity & Visual Systems",
+                  "textWrap": "balance",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:bi6tSa8rK:n0",
+                      "type": "TextBlock",
+                      "tag": "h1",
+                      "textAlignment": "start",
+                      "textStylePreset": "euFZRJPAm",
+                      "children": [
+                        {
+                          "id": "v:bi6tSa8rK:n1",
+                          "type": "TextRun",
+                          "text": "Okanu Gracious — Strategic Brand Identity & Visual Systems",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "Qlv4jDGrD",
+                  "type": "RichTextNode",
+                  "name": "Introduction Detail",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "textAlignment": "start",
+                  "textStylePreset": "IAGktIJhQ",
+                  "height": "auto",
+                  "maxWidth": "630px",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Transforming businesses into timeless brand identities through strategic design, cultural intelligence, and visual storytelling.",
+                  "textWrap": "balance",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:Qlv4jDGrD:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textAlignment": "start",
+                      "textStylePreset": "IAGktIJhQ",
+                      "children": [
+                        {
+                          "id": "v:Qlv4jDGrD:n1",
+                          "type": "TextRun",
+                          "text": "Transforming businesses into timeless brand identities through strategic design, cultural intelligence, and visual storytelling.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "AywYpNa7R",
+                  "type": "FrameNode",
+                  "name": "Introduction Actions",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "gap": "12px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "overflow": "clip",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "center",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "auto",
+                  "children": [
+                    {
+                      "id": "e71BnQEXv",
+                      "type": "FrameNode",
+                      "name": "View Selected Work",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "cursor": "pointer",
+                      "fill": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                      "gap": "10px",
+                      "height": "auto",
+                      "hoverEffect": {
+                        "opacity": 0.82,
+                        "x": "0px",
+                        "y": "0px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.44,
+                            0,
+                            0.56,
+                            1
+                          ],
+                          "duration": "0.2s",
+                          "delay": "0s"
+                        }
+                      },
+                      "layout": "stack",
+                      "overflow": "clip",
+                      "padding": "13px 20px 13px 20px",
+                      "paddingBottom": "13px",
+                      "paddingLeft": "20px",
+                      "paddingRight": "20px",
+                      "paddingTop": "13px",
+                      "position": "relative",
+                      "radius": "999px",
+                      "radiusBottomLeft": "999px",
+                      "radiusBottomRight": "999px",
+                      "radiusTopLeft": "999px",
+                      "radiusTopRight": "999px",
+                      "stackAlignment": "center",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "center",
+                      "stackWrapEnabled": false,
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "nK7fmCfi3",
+                          "type": "RichTextNode",
+                          "name": "View Selected Work",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "14px",
+                          "fontStyle": "normal",
+                          "fontWeight": 600,
+                          "lineHeight": "1em",
+                          "textColor": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "View Selected Work",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:nK7fmCfi3:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "14px",
+                              "fontStyle": "normal",
+                              "fontWeight": 600,
+                              "lineHeight": "1em",
+                              "textColor": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)",
+                              "children": [
+                                {
+                                  "id": "v:nK7fmCfi3:n1",
+                                  "type": "TextRun",
+                                  "text": "View Selected Work",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "14px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 600,
+                                  "textColor": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "Vd7NKiGRp",
+                      "type": "FrameNode",
+                      "name": "Get in Touch",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "border": "1px solid #D8D8DC",
+                      "borderBottom": "1px",
+                      "borderLeft": "1px",
+                      "borderRight": "1px",
+                      "borderWidth": "1px",
+                      "borderTop": "1px",
+                      "cursor": "pointer",
+                      "gap": "10px",
+                      "height": "auto",
+                      "hoverEffect": {
+                        "opacity": 1,
+                        "x": "0px",
+                        "y": "0px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "backgroundColor": "#F4F4F5",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.44,
+                            0,
+                            0.56,
+                            1
+                          ],
+                          "duration": "0.2s",
+                          "delay": "0s"
+                        }
+                      },
+                      "layout": "stack",
+                      "link": {
+                        "href": "mailto:okanumegracious@gmail.com"
+                      },
+                      "overflow": "clip",
+                      "padding": "12px 20px 12px 20px",
+                      "paddingBottom": "12px",
+                      "paddingLeft": "20px",
+                      "paddingRight": "20px",
+                      "paddingTop": "12px",
+                      "position": "relative",
+                      "radius": "999px",
+                      "radiusBottomLeft": "999px",
+                      "radiusBottomRight": "999px",
+                      "radiusTopLeft": "999px",
+                      "radiusTopRight": "999px",
+                      "stackAlignment": "center",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "center",
+                      "stackWrapEnabled": false,
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "hYeJWfjwz",
+                          "type": "RichTextNode",
+                          "name": "Get in Touch",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "14px",
+                          "fontStyle": "normal",
+                          "fontWeight": 600,
+                          "lineHeight": "1em",
+                          "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Get in Touch",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:hYeJWfjwz:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "14px",
+                              "fontStyle": "normal",
+                              "fontWeight": 600,
+                              "lineHeight": "1em",
+                              "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                              "children": [
+                                {
+                                  "id": "v:hYeJWfjwz:n1",
+                                  "type": "TextRun",
+                                  "text": "Get in Touch",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "14px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 600,
+                                  "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -544,
+            "y": -100,
+            "width": 1088,
+            "height": 200
+          }
+        },
+        {
+          "id": "wMlR96cK0",
+          "type": "FrameNode",
+          "name": "Core Specializations",
+          "$groundNodeId": "vEu06lP_X",
+          "$scopeId": "yHxwX_gQU",
+          "gap": "34px",
+          "height": "auto",
+          "layout": "stack",
+          "overflow": "clip",
+          "padding": "0px 56px 120px 56px",
+          "paddingBottom": "120px",
+          "paddingLeft": "56px",
+          "paddingRight": "56px",
+          "paddingTop": "0px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1088px",
+          "children": [
+            {
+              "id": "pEwqh36lY",
+              "type": "FrameNode",
+              "name": "Section Heading",
+              "$groundNodeId": "vEu06lP_X",
+              "$scopeId": "yHxwX_gQU",
+              "height": "auto",
+              "layout": "stack",
+              "overflow": "visible",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "stackAlignment": "end",
+              "stackDirection": "horizontal",
+              "stackDistribution": "space-between",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "YrJnr07aF",
+                  "type": "RichTextNode",
+                  "name": "Section Label",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "textStylePreset": "ZnJPhsShG",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Core Specializations",
+                  "width": "auto",
+                  "children": [
+                    {
+                      "id": "v:YrJnr07aF:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textStylePreset": "ZnJPhsShG",
+                      "children": [
+                        {
+                          "id": "v:YrJnr07aF:n1",
+                          "type": "TextRun",
+                          "text": "Core Specializations",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "QVrFMNSX6",
+                  "type": "RichTextNode",
+                  "name": "Section Caption",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                  "textStylePreset": "GJaxRcs1B",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Three focused offers, built for clarity.",
+                  "width": "auto",
+                  "children": [
+                    {
+                      "id": "v:QVrFMNSX6:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                      "textStylePreset": "GJaxRcs1B",
+                      "children": [
+                        {
+                          "id": "v:QVrFMNSX6:n1",
+                          "type": "TextRun",
+                          "text": "Three focused offers, built for clarity.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "QCqdhvXIK",
+              "type": "FrameNode",
+              "name": "Service Grid",
+              "$groundNodeId": "vEu06lP_X",
+              "$scopeId": "yHxwX_gQU",
+              "gap": "16px",
+              "gridAlignment": "start",
+              "gridColumnCount": 3,
+              "gridColumnMinWidth": "240px",
+              "gridRowCount": 1,
+              "gridRowHeight": "200px",
+              "gridRowHeightType": "auto",
+              "height": "auto",
+              "layout": "grid",
+              "overflow": "clip",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "X_l1cf2tT",
+                  "type": "ComponentInstanceNode",
+                  "name": "Brand Identity Systems",
+                  "$componentDisplayName": "Service Card",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "paginationVariants": null,
+                  "component": "pnWfEXbg8",
+                  "height": "1fr",
+                  "position": "relative",
+                  "width": "1fr",
+                  "$control__IG0IlKaSk": "Brand Identity Systems",
+                  "$control__l7Itdsp24": "Full visual identities, color strategy, typography, and brand guidelines.",
+                  "$control__w6BRTl7jr": "1",
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "gT1ghBDrc",
+                  "type": "ComponentInstanceNode",
+                  "name": "Logo & Mark Design",
+                  "$componentDisplayName": "Service Card",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "paginationVariants": null,
+                  "component": "pnWfEXbg8",
+                  "height": "1fr",
+                  "position": "relative",
+                  "width": "1fr",
+                  "$control__IG0IlKaSk": "Logo & Mark Design",
+                  "$control__l7Itdsp24": "Strategic, timeless logo marks tailored to modern businesses.",
+                  "$control__w6BRTl7jr": "1",
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "xrZN7gQgL",
+                  "type": "ComponentInstanceNode",
+                  "name": "Graphic & Print Solutions",
+                  "$componentDisplayName": "Service Card",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "paginationVariants": null,
+                  "component": "pnWfEXbg8",
+                  "height": "1fr",
+                  "position": "relative",
+                  "width": "1fr",
+                  "$control__IG0IlKaSk": "Graphic & Print Solutions",
+                  "$control__l7Itdsp24": "Print collateral, digital media, and promotional design.",
+                  "$control__w6BRTl7jr": "1",
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -544,
+            "y": -100,
+            "width": 1088,
+            "height": 200
+          }
+        },
+        {
+          "id": "xcCikXhHz",
+          "type": "FrameNode",
+          "name": "Selected Projects",
+          "$groundNodeId": "vEu06lP_X",
+          "$scopeId": "yHxwX_gQU",
+          "elementId": "selected-work",
+          "gap": "36px",
+          "height": "auto",
+          "layout": "stack",
+          "overflow": "visible",
+          "padding": "0px 56px 120px 56px",
+          "paddingBottom": "120px",
+          "paddingLeft": "56px",
+          "paddingRight": "56px",
+          "paddingTop": "0px",
+          "position": "relative",
+          "scrollTargetEnabled": true,
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1208px",
+          "children": [
+            {
+              "id": "lTZs_eCjq",
+              "type": "FrameNode",
+              "name": "Work Heading",
+              "$groundNodeId": "vEu06lP_X",
+              "$scopeId": "yHxwX_gQU",
+              "height": "auto",
+              "layout": "stack",
+              "overflow": "visible",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "stackAlignment": "end",
+              "stackDirection": "horizontal",
+              "stackDistribution": "space-between",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "SJQpHa_fH",
+                  "type": "RichTextNode",
+                  "name": "Section Label",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "textStylePreset": "ZnJPhsShG",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Selected Projects",
+                  "width": "auto",
+                  "children": [
+                    {
+                      "id": "v:SJQpHa_fH:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textStylePreset": "ZnJPhsShG",
+                      "children": [
+                        {
+                          "id": "v:SJQpHa_fH:n1",
+                          "type": "TextRun",
+                          "text": "Selected Projects",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "ij1T_4zaG",
+                  "type": "RichTextNode",
+                  "name": "Section Note",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                  "textStylePreset": "GJaxRcs1B",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Identity systems in motion.",
+                  "width": "auto",
+                  "children": [
+                    {
+                      "id": "v:ij1T_4zaG:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                      "textStylePreset": "GJaxRcs1B",
+                      "children": [
+                        {
+                          "id": "v:ij1T_4zaG:n1",
+                          "type": "TextRun",
+                          "text": "Identity systems in motion.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "XmODuGdGZ",
+              "type": "FrameNode",
+              "name": "Featured Work Gallery",
+              "$groundNodeId": "vEu06lP_X",
+              "$scopeId": "yHxwX_gQU",
+              "gap": "44px 24px",
+              "gridAlignment": "start",
+              "gridColumnCount": 2,
+              "gridColumnMinWidth": "420px",
+              "gridRowCount": 1,
+              "gridRowHeight": "200px",
+              "gridRowHeightType": "fit",
+              "height": "auto",
+              "layout": "grid",
+              "overflow": "visible",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "width": "1088px",
+              "children": [
+                {
+                  "id": "rgOWJXlv7",
+                  "type": "FrameNode",
+                  "name": "De Empirez",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "fill": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)",
+                  "gap": "15px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "overflow": "visible",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "kXMIrXu5L",
+                      "type": "FrameNode",
+                      "name": "Project Thumbnail",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "fill": "data:framer/asset-reference,dynoOPDdL8ck1pzuUg34WMS5I.jpg?originalFilename=Backup_of_De+empirez+1-44-1.jpg&width=1509&height=1133",
+                      "gap": "0px",
+                      "height": "310px",
+                      "hoverEffect": {
+                        "opacity": 1,
+                        "x": "0px",
+                        "y": "0px",
+                        "scale": 1.02,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.44,
+                            0,
+                            0.56,
+                            1
+                          ],
+                          "duration": "0.25s",
+                          "delay": "0s"
+                        }
+                      },
+                      "layout": "stack",
+                      "onTap": [
+                        {
+                          "action": "SET_VARIANT",
+                          "controls": {
+                            "variant": "rgOWJXlv7"
+                          }
+                        }
+                      ],
+                      "overflow": "clip",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "radius": "6px",
+                      "radiusBottomLeft": "6px",
+                      "radiusBottomRight": "6px",
+                      "radiusTopLeft": "6px",
+                      "radiusTopRight": "6px",
+                      "stackAlignment": "center",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "center",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "$rect": {
+                        "x": -100,
+                        "y": -155,
+                        "width": 200,
+                        "height": 310
+                      }
+                    },
+                    {
+                      "id": "o_KJYJaWS",
+                      "type": "FrameNode",
+                      "name": "Project Details",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "height": "auto",
+                      "layout": "stack",
+                      "overflow": "visible",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "space-between",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "OqgU123sa",
+                          "type": "RichTextNode",
+                          "name": "Project Title",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "17px",
+                          "fontStyle": "normal",
+                          "fontWeight": 700,
+                          "letterSpacing": "-0.3px",
+                          "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "De Empirez",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:OqgU123sa:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "17px",
+                              "fontStyle": "normal",
+                              "fontWeight": 700,
+                              "letterSpacing": "-0.3px",
+                              "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                              "children": [
+                                {
+                                  "id": "v:OqgU123sa:n1",
+                                  "type": "TextRun",
+                                  "text": "De Empirez",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "17px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 700,
+                                  "letterSpacing": "-0.3px",
+                                  "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "YbfasAKQV",
+                          "type": "RichTextNode",
+                          "name": "Project Meta",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "12px",
+                          "fontStyle": "normal",
+                          "fontWeight": 500,
+                          "letterSpacing": "0.2px",
+                          "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Music & Entertainment / 2023",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:YbfasAKQV:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "12px",
+                              "fontStyle": "normal",
+                              "fontWeight": 500,
+                              "letterSpacing": "0.2px",
+                              "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                              "children": [
+                                {
+                                  "id": "v:YbfasAKQV:n1",
+                                  "type": "TextRun",
+                                  "text": "Music & Entertainment / 2023",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "12px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 500,
+                                  "letterSpacing": "0.2px",
+                                  "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "VZXw2eKYL",
+                      "type": "FrameNode",
+                      "name": "Case Study Detail",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "gap": "7px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "overflow": "clip",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "cZEN7Dmb4",
+                          "type": "RichTextNode",
+                          "name": "Project Scope",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "12px",
+                          "fontStyle": "normal",
+                          "fontWeight": 600,
+                          "letterSpacing": "0.3px",
+                          "lineHeight": "1.35em",
+                          "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Full Brand Identity System, Typography, & Visual Collateral",
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:cZEN7Dmb4:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "12px",
+                              "fontStyle": "normal",
+                              "fontWeight": 600,
+                              "letterSpacing": "0.3px",
+                              "lineHeight": "1.35em",
+                              "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                              "children": [
+                                {
+                                  "id": "v:cZEN7Dmb4:n1",
+                                  "type": "TextRun",
+                                  "text": "Full Brand Identity System, Typography, & Visual Collateral",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "12px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 600,
+                                  "letterSpacing": "0.3px",
+                                  "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "nZi67hzS9",
+                          "type": "RichTextNode",
+                          "name": "Project Description",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontSize": "13px",
+                          "lineHeight": "1.45em",
+                          "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Created a cross-cultural visual identity system for a Sweden-based music group, focusing on bold typography and promotional media.",
+                          "textWrap": "balance",
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:nZi67hzS9:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontSize": "13px",
+                              "lineHeight": "1.45em",
+                              "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                              "children": [
+                                {
+                                  "id": "v:nZi67hzS9:n1",
+                                  "type": "TextRun",
+                                  "text": "Created a cross-cultural visual identity system for a Sweden-based music group, focusing on bold typography and promotional media.",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontSize": "13px",
+                                  "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "SoNsNjSFh",
+                  "type": "FrameNode",
+                  "name": "Sprout Organics",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "fill": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)",
+                  "gap": "15px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "overflow": "visible",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "sgy5SldRC",
+                      "type": "FrameNode",
+                      "name": "Project Thumbnail",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "fill": "data:framer/asset-reference,N0O4eJdrdbU0AzDGAUU4bjm3MZE.jpg?originalFilename=Sprout.jpg&width=1920&height=1080",
+                      "gap": "0px",
+                      "height": "310px",
+                      "hoverEffect": {
+                        "opacity": 1,
+                        "x": "0px",
+                        "y": "0px",
+                        "scale": 1.02,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.44,
+                            0,
+                            0.56,
+                            1
+                          ],
+                          "duration": "0.25s",
+                          "delay": "0s"
+                        }
+                      },
+                      "layout": "stack",
+                      "onTap": [
+                        {
+                          "action": "SET_VARIANT",
+                          "controls": {
+                            "variant": "SoNsNjSFh"
+                          }
+                        }
+                      ],
+                      "overflow": "clip",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "radius": "6px",
+                      "radiusBottomLeft": "6px",
+                      "radiusBottomRight": "6px",
+                      "radiusTopLeft": "6px",
+                      "radiusTopRight": "6px",
+                      "stackAlignment": "center",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "center",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "$rect": {
+                        "x": -100,
+                        "y": -155,
+                        "width": 200,
+                        "height": 310
+                      }
+                    },
+                    {
+                      "id": "USRKfnj89",
+                      "type": "FrameNode",
+                      "name": "Project Details",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "height": "auto",
+                      "layout": "stack",
+                      "overflow": "visible",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "space-between",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "hRpoiQr8A",
+                          "type": "RichTextNode",
+                          "name": "Project Title",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "17px",
+                          "fontStyle": "normal",
+                          "fontWeight": 700,
+                          "letterSpacing": "-0.3px",
+                          "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Sprout Organics",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:hRpoiQr8A:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "17px",
+                              "fontStyle": "normal",
+                              "fontWeight": 700,
+                              "letterSpacing": "-0.3px",
+                              "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                              "children": [
+                                {
+                                  "id": "v:hRpoiQr8A:n1",
+                                  "type": "TextRun",
+                                  "text": "Sprout Organics",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "17px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 700,
+                                  "letterSpacing": "-0.3px",
+                                  "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "tLnBOB3Vq",
+                          "type": "RichTextNode",
+                          "name": "Project Meta",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "12px",
+                          "fontStyle": "normal",
+                          "fontWeight": 500,
+                          "letterSpacing": "0.2px",
+                          "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Agriculture & Sustainable Produce / 2025",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:tLnBOB3Vq:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "12px",
+                              "fontStyle": "normal",
+                              "fontWeight": 500,
+                              "letterSpacing": "0.2px",
+                              "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                              "children": [
+                                {
+                                  "id": "v:tLnBOB3Vq:n1",
+                                  "type": "TextRun",
+                                  "text": "Agriculture & Sustainable Produce / 2025",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "12px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 500,
+                                  "letterSpacing": "0.2px",
+                                  "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "KxotrO2yp",
+                      "type": "FrameNode",
+                      "name": "Case Study Detail",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "gap": "7px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "overflow": "clip",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "CNw0cFf6C",
+                          "type": "RichTextNode",
+                          "name": "Project Scope",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "12px",
+                          "fontStyle": "normal",
+                          "fontWeight": 600,
+                          "letterSpacing": "0.3px",
+                          "lineHeight": "1.35em",
+                          "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Identity Design & Eco-Friendly Packaging System",
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:CNw0cFf6C:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "12px",
+                              "fontStyle": "normal",
+                              "fontWeight": 600,
+                              "letterSpacing": "0.3px",
+                              "lineHeight": "1.35em",
+                              "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                              "children": [
+                                {
+                                  "id": "v:CNw0cFf6C:n1",
+                                  "type": "TextRun",
+                                  "text": "Identity Design & Eco-Friendly Packaging System",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "12px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 600,
+                                  "letterSpacing": "0.3px",
+                                  "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "A5XUQ3Fi6",
+                          "type": "RichTextNode",
+                          "name": "Project Description",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontSize": "13px",
+                          "lineHeight": "1.45em",
+                          "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Designed an organic, nature-inspired visual identity emphasizing sustainability, purity, and modern agricultural branding.",
+                          "textWrap": "balance",
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:A5XUQ3Fi6:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontSize": "13px",
+                              "lineHeight": "1.45em",
+                              "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                              "children": [
+                                {
+                                  "id": "v:A5XUQ3Fi6:n1",
+                                  "type": "TextRun",
+                                  "text": "Designed an organic, nature-inspired visual identity emphasizing sustainability, purity, and modern agricultural branding.",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontSize": "13px",
+                                  "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "naYjlsX1I",
+                  "type": "FrameNode",
+                  "name": "Xexapay",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "fill": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)",
+                  "gap": "15px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "overflow": "visible",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "DPol_3FCM",
+                      "type": "FrameNode",
+                      "name": "Project Thumbnail",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "fill": "data:framer/asset-reference,qnltmXKMRU2qw9JOuhdTUcazhE.jpg?originalFilename=XexaPay+Brand+Identity+1.jpg&width=3508&height=2482",
+                      "gap": "0px",
+                      "height": "310px",
+                      "hoverEffect": {
+                        "opacity": 1,
+                        "x": "0px",
+                        "y": "0px",
+                        "scale": 1.02,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.44,
+                            0,
+                            0.56,
+                            1
+                          ],
+                          "duration": "0.25s",
+                          "delay": "0s"
+                        }
+                      },
+                      "layout": "stack",
+                      "onTap": [
+                        {
+                          "action": "SET_VARIANT",
+                          "controls": {
+                            "variant": "naYjlsX1I"
+                          }
+                        }
+                      ],
+                      "overflow": "clip",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "radius": "6px",
+                      "radiusBottomLeft": "6px",
+                      "radiusBottomRight": "6px",
+                      "radiusTopLeft": "6px",
+                      "radiusTopRight": "6px",
+                      "stackAlignment": "center",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "center",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "$rect": {
+                        "x": -100,
+                        "y": -155,
+                        "width": 200,
+                        "height": 310
+                      }
+                    },
+                    {
+                      "id": "JVmzfdRfL",
+                      "type": "FrameNode",
+                      "name": "Project Details",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "height": "auto",
+                      "layout": "stack",
+                      "overflow": "visible",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "space-between",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "Xt0WbaDVD",
+                          "type": "RichTextNode",
+                          "name": "Project Title",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "17px",
+                          "fontStyle": "normal",
+                          "fontWeight": 700,
+                          "letterSpacing": "-0.3px",
+                          "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Xexapay",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:Xt0WbaDVD:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "17px",
+                              "fontStyle": "normal",
+                              "fontWeight": 700,
+                              "letterSpacing": "-0.3px",
+                              "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                              "children": [
+                                {
+                                  "id": "v:Xt0WbaDVD:n1",
+                                  "type": "TextRun",
+                                  "text": "Xexapay",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "17px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 700,
+                                  "letterSpacing": "-0.3px",
+                                  "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "FvncUaT6d",
+                          "type": "RichTextNode",
+                          "name": "Project Meta",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "12px",
+                          "fontStyle": "normal",
+                          "fontWeight": 500,
+                          "letterSpacing": "0.2px",
+                          "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Fintech & Financial Technology / 2024",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:FvncUaT6d:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "12px",
+                              "fontStyle": "normal",
+                              "fontWeight": 500,
+                              "letterSpacing": "0.2px",
+                              "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                              "children": [
+                                {
+                                  "id": "v:FvncUaT6d:n1",
+                                  "type": "TextRun",
+                                  "text": "Fintech & Financial Technology / 2024",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "12px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 500,
+                                  "letterSpacing": "0.2px",
+                                  "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "ehfFK7T2O",
+                      "type": "FrameNode",
+                      "name": "Case Study Detail",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "gap": "7px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "overflow": "clip",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "Jut_9pQU6",
+                          "type": "RichTextNode",
+                          "name": "Project Scope",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "12px",
+                          "fontStyle": "normal",
+                          "fontWeight": 600,
+                          "letterSpacing": "0.3px",
+                          "lineHeight": "1.35em",
+                          "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Brand Identity & Modern Digital Assets",
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:Jut_9pQU6:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "12px",
+                              "fontStyle": "normal",
+                              "fontWeight": 600,
+                              "letterSpacing": "0.3px",
+                              "lineHeight": "1.35em",
+                              "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                              "children": [
+                                {
+                                  "id": "v:Jut_9pQU6:n1",
+                                  "type": "TextRun",
+                                  "text": "Brand Identity & Modern Digital Assets",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "12px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 600,
+                                  "letterSpacing": "0.3px",
+                                  "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "k1UHAeb_l",
+                          "type": "RichTextNode",
+                          "name": "Project Description",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontSize": "13px",
+                          "lineHeight": "1.45em",
+                          "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Developed a clean, trust-focused brand identity built to simplify financial transactions and scale modern fintech visual touchpoints.",
+                          "textWrap": "balance",
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:k1UHAeb_l:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontSize": "13px",
+                              "lineHeight": "1.45em",
+                              "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                              "children": [
+                                {
+                                  "id": "v:k1UHAeb_l:n1",
+                                  "type": "TextRun",
+                                  "text": "Developed a clean, trust-focused brand identity built to simplify financial transactions and scale modern fintech visual touchpoints.",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontSize": "13px",
+                                  "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "bWoPts1T7",
+                  "type": "FrameNode",
+                  "name": "Vespera",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "fill": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)",
+                  "gap": "15px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "overflow": "visible",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "vertical",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "AOM61WvlD",
+                      "type": "FrameNode",
+                      "name": "Project Thumbnail",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "fill": "data:framer/asset-reference,auwEfPi7LeZoPmDF3aPfqjyC1Qk.jpg?originalFilename=first+page+vespera.jpg&width=4878&height=3642",
+                      "gap": "0px",
+                      "height": "310px",
+                      "hoverEffect": {
+                        "opacity": 1,
+                        "x": "0px",
+                        "y": "0px",
+                        "scale": 1.02,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.44,
+                            0,
+                            0.56,
+                            1
+                          ],
+                          "duration": "0.25s",
+                          "delay": "0s"
+                        }
+                      },
+                      "layout": "stack",
+                      "onTap": [
+                        {
+                          "action": "SET_VARIANT",
+                          "controls": {
+                            "variant": "bWoPts1T7"
+                          }
+                        }
+                      ],
+                      "overflow": "clip",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "radius": "6px",
+                      "radiusBottomLeft": "6px",
+                      "radiusBottomRight": "6px",
+                      "radiusTopLeft": "6px",
+                      "radiusTopRight": "6px",
+                      "stackAlignment": "center",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "center",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "$rect": {
+                        "x": -100,
+                        "y": -155,
+                        "width": 200,
+                        "height": 310
+                      }
+                    },
+                    {
+                      "id": "e49eqHeky",
+                      "type": "FrameNode",
+                      "name": "Project Details",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "height": "auto",
+                      "layout": "stack",
+                      "overflow": "visible",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "space-between",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "kuJS8iQPq",
+                          "type": "RichTextNode",
+                          "name": "Project Title",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "17px",
+                          "fontStyle": "normal",
+                          "fontWeight": 700,
+                          "letterSpacing": "-0.3px",
+                          "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Vespera",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:kuJS8iQPq:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "17px",
+                              "fontStyle": "normal",
+                              "fontWeight": 700,
+                              "letterSpacing": "-0.3px",
+                              "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                              "children": [
+                                {
+                                  "id": "v:kuJS8iQPq:n1",
+                                  "type": "TextRun",
+                                  "text": "Vespera",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "17px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 700,
+                                  "letterSpacing": "-0.3px",
+                                  "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "mYcr9uH0u",
+                          "type": "RichTextNode",
+                          "name": "Project Meta",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "12px",
+                          "fontStyle": "normal",
+                          "fontWeight": 500,
+                          "letterSpacing": "0.2px",
+                          "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Sleep & Wellness Industry / 2026",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:mYcr9uH0u:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "12px",
+                              "fontStyle": "normal",
+                              "fontWeight": 500,
+                              "letterSpacing": "0.2px",
+                              "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                              "children": [
+                                {
+                                  "id": "v:mYcr9uH0u:n1",
+                                  "type": "TextRun",
+                                  "text": "Sleep & Wellness Industry / 2026",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "12px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 500,
+                                  "letterSpacing": "0.2px",
+                                  "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "Ngu1zhLXo",
+                      "type": "FrameNode",
+                      "name": "Case Study Detail",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "gap": "7px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "overflow": "clip",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "1fr",
+                      "children": [
+                        {
+                          "id": "FUVyp8xYc",
+                          "type": "RichTextNode",
+                          "name": "Project Scope",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "12px",
+                          "fontStyle": "normal",
+                          "fontWeight": 600,
+                          "letterSpacing": "0.3px",
+                          "lineHeight": "1.35em",
+                          "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Brand Identity & Minimalist Visual System",
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:FUVyp8xYc:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "12px",
+                              "fontStyle": "normal",
+                              "fontWeight": 600,
+                              "letterSpacing": "0.3px",
+                              "lineHeight": "1.35em",
+                              "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                              "children": [
+                                {
+                                  "id": "v:FUVyp8xYc:n1",
+                                  "type": "TextRun",
+                                  "text": "Brand Identity & Minimalist Visual System",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "12px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 600,
+                                  "letterSpacing": "0.3px",
+                                  "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "hhWh74PPN",
+                          "type": "RichTextNode",
+                          "name": "Project Description",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontSize": "13px",
+                          "lineHeight": "1.45em",
+                          "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Built a soothing, high-end visual brand identity crafted around rest, luxury wellness, and modern sleep science aesthetics.",
+                          "textWrap": "balance",
+                          "width": "1fr",
+                          "children": [
+                            {
+                              "id": "v:hhWh74PPN:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontSize": "13px",
+                              "lineHeight": "1.45em",
+                              "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+                              "children": [
+                                {
+                                  "id": "v:hhWh74PPN:n1",
+                                  "type": "TextRun",
+                                  "text": "Built a soothing, high-end visual brand identity crafted around rest, luxury wellness, and modern sleep science aesthetics.",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontSize": "13px",
+                                  "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -544,
+                "y": -100,
+                "width": 1088,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -64,
+            "y": 1272,
+            "width": 1208,
+            "height": 200
+          }
+        },
+        {
+          "id": "MmfcDYqN9",
+          "type": "FrameNode",
+          "name": "About & Philosophy",
+          "$groundNodeId": "vEu06lP_X",
+          "$scopeId": "yHxwX_gQU",
+          "gap": "90px",
+          "height": "auto",
+          "layout": "stack",
+          "overflow": "clip",
+          "padding": "0px 56px 120px 56px",
+          "paddingBottom": "120px",
+          "paddingLeft": "56px",
+          "paddingRight": "56px",
+          "paddingTop": "0px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "horizontal",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1088px",
+          "children": [
+            {
+              "id": "leApltFEi",
+              "type": "RichTextNode",
+              "name": "Section Label",
+              "$groundNodeId": "vEu06lP_X",
+              "$scopeId": "yHxwX_gQU",
+              "textStylePreset": "ZnJPhsShG",
+              "height": "auto",
+              "position": "relative",
+              "tag": "p",
+              "text": "About / Philosophy",
+              "width": "auto",
+              "children": [
+                {
+                  "id": "v:leApltFEi:n0",
+                  "type": "TextBlock",
+                  "tag": "p",
+                  "textStylePreset": "ZnJPhsShG",
+                  "children": [
+                    {
+                      "id": "v:leApltFEi:n1",
+                      "type": "TextRun",
+                      "text": "About / Philosophy",
+                      "bold": false,
+                      "italic": false,
+                      "inlineCode": false
+                    }
+                  ]
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "MJLhAsot7",
+              "type": "FrameNode",
+              "name": "Philosophy Content",
+              "$groundNodeId": "vEu06lP_X",
+              "$scopeId": "yHxwX_gQU",
+              "gap": "36px",
+              "height": "auto",
+              "layout": "stack",
+              "overflow": "visible",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "600px",
+              "children": [
+                {
+                  "id": "EqHy8IkXl",
+                  "type": "RichTextNode",
+                  "name": "Philosophy",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "fontName": "Inter",
+                  "fontSize": "27px",
+                  "fontStyle": "normal",
+                  "fontWeight": 600,
+                  "letterSpacing": "-0.8px",
+                  "lineHeight": "1.22em",
+                  "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "I connect strategic analysis with creative instinct to build identities that are both memorable and useful. The goal is not simply to make a brand look good — it’s to give it a visual language people can recognise, trust, and carry forward.",
+                  "textWrap": "balance",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:EqHy8IkXl:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "fontName": "Inter",
+                      "fontSize": "27px",
+                      "fontStyle": "normal",
+                      "fontWeight": 600,
+                      "letterSpacing": "-0.8px",
+                      "lineHeight": "1.22em",
+                      "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                      "children": [
+                        {
+                          "id": "v:EqHy8IkXl:n1",
+                          "type": "TextRun",
+                          "text": "I connect strategic analysis with creative instinct to build identities that are both memorable and useful. The goal is not simply to make a brand look good — it’s to give it a visual language people can recognise, trust, and carry forward.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "fontName": "Inter",
+                          "fontSize": "27px",
+                          "fontStyle": "normal",
+                          "fontWeight": 600,
+                          "letterSpacing": "-0.8px",
+                          "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "k4bFeZLGv",
+                  "type": "FrameNode",
+                  "name": "Studio Statistics",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "borderBottom": "0px",
+                  "borderColor": "#D8D8DC",
+                  "borderLeft": "0px",
+                  "borderRight": "0px",
+                  "borderStyle": "solid",
+                  "borderTop": "1px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "overflow": "visible",
+                  "padding": "22px 0px 0px 0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "22px",
+                  "position": "relative",
+                  "stackAlignment": "start",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "space-between",
+                  "stackWrapEnabled": false,
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "ejKy0QTvn",
+                      "type": "FrameNode",
+                      "name": "Experience",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "gap": "5px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "overflow": "visible",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "TsbE5_InH",
+                          "type": "RichTextNode",
+                          "name": "Experience Value",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "13px",
+                          "fontStyle": "normal",
+                          "fontWeight": 700,
+                          "letterSpacing": "0px",
+                          "lineHeight": "1.35em",
+                          "openTypeFontFeatures": {
+                            "blwf": "on",
+                            "cv03": "on",
+                            "cv04": "on",
+                            "cv09": "on",
+                            "cv11": "on"
+                          },
+                          "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "3+ Years",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:TsbE5_InH:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "13px",
+                              "fontStyle": "normal",
+                              "fontWeight": 700,
+                              "letterSpacing": "0px",
+                              "lineHeight": "1.35em",
+                              "openTypeFontFeatures": {
+                                "blwf": "on",
+                                "cv03": "on",
+                                "cv04": "on",
+                                "cv09": "on",
+                                "cv11": "on"
+                              },
+                              "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                              "children": [
+                                {
+                                  "id": "v:TsbE5_InH:n1",
+                                  "type": "TextRun",
+                                  "text": "3+ Years",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "13px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 700,
+                                  "letterSpacing": "0px",
+                                  "openTypeFontFeatures": {
+                                    "blwf": "on",
+                                    "cv03": "on",
+                                    "cv04": "on",
+                                    "cv09": "on",
+                                    "cv11": "on"
+                                  },
+                                  "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "x0VeBiTXr",
+                          "type": "RichTextNode",
+                          "name": "Experience Label",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "textStylePreset": "ZnJPhsShG",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Experience",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:x0VeBiTXr:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textStylePreset": "ZnJPhsShG",
+                              "children": [
+                                {
+                                  "id": "v:x0VeBiTXr:n1",
+                                  "type": "TextRun",
+                                  "text": "Experience",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "QWzECx2KW",
+                      "type": "FrameNode",
+                      "name": "Clients",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "gap": "5px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "overflow": "visible",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "E3AGdvQ74",
+                          "type": "RichTextNode",
+                          "name": "Clients Value",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "13px",
+                          "fontStyle": "normal",
+                          "fontWeight": 700,
+                          "letterSpacing": "0px",
+                          "lineHeight": "1.35em",
+                          "openTypeFontFeatures": {
+                            "blwf": "on",
+                            "cv03": "on",
+                            "cv04": "on",
+                            "cv09": "on",
+                            "cv11": "on"
+                          },
+                          "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Global + Local",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:E3AGdvQ74:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "13px",
+                              "fontStyle": "normal",
+                              "fontWeight": 700,
+                              "letterSpacing": "0px",
+                              "lineHeight": "1.35em",
+                              "openTypeFontFeatures": {
+                                "blwf": "on",
+                                "cv03": "on",
+                                "cv04": "on",
+                                "cv09": "on",
+                                "cv11": "on"
+                              },
+                              "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                              "children": [
+                                {
+                                  "id": "v:E3AGdvQ74:n1",
+                                  "type": "TextRun",
+                                  "text": "Global + Local",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "13px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 700,
+                                  "letterSpacing": "0px",
+                                  "openTypeFontFeatures": {
+                                    "blwf": "on",
+                                    "cv03": "on",
+                                    "cv04": "on",
+                                    "cv09": "on",
+                                    "cv11": "on"
+                                  },
+                                  "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "wUxRq3jMj",
+                          "type": "RichTextNode",
+                          "name": "Clients Label",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "textStylePreset": "ZnJPhsShG",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Clients",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:wUxRq3jMj:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textStylePreset": "ZnJPhsShG",
+                              "children": [
+                                {
+                                  "id": "v:wUxRq3jMj:n1",
+                                  "type": "TextRun",
+                                  "text": "Clients",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "sdgZ_6ye1",
+                      "type": "FrameNode",
+                      "name": "Leadership",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "gap": "5px",
+                      "height": "auto",
+                      "layout": "stack",
+                      "overflow": "visible",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "stackAlignment": "start",
+                      "stackDirection": "vertical",
+                      "stackDistribution": "start",
+                      "stackWrapEnabled": false,
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "WT1Mf7x5a",
+                          "type": "RichTextNode",
+                          "name": "Leadership Value",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "13px",
+                          "fontStyle": "normal",
+                          "fontWeight": 700,
+                          "letterSpacing": "0px",
+                          "lineHeight": "1.35em",
+                          "openTypeFontFeatures": {
+                            "blwf": "on",
+                            "cv03": "on",
+                            "cv04": "on",
+                            "cv09": "on",
+                            "cv11": "on"
+                          },
+                          "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "500+",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:WT1Mf7x5a:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "13px",
+                              "fontStyle": "normal",
+                              "fontWeight": 700,
+                              "letterSpacing": "0px",
+                              "lineHeight": "1.35em",
+                              "openTypeFontFeatures": {
+                                "blwf": "on",
+                                "cv03": "on",
+                                "cv04": "on",
+                                "cv09": "on",
+                                "cv11": "on"
+                              },
+                              "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                              "children": [
+                                {
+                                  "id": "v:WT1Mf7x5a:n1",
+                                  "type": "TextRun",
+                                  "text": "500+",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "13px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 700,
+                                  "letterSpacing": "0px",
+                                  "openTypeFontFeatures": {
+                                    "blwf": "on",
+                                    "cv03": "on",
+                                    "cv04": "on",
+                                    "cv09": "on",
+                                    "cv11": "on"
+                                  },
+                                  "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "klF9JNtbQ",
+                          "type": "RichTextNode",
+                          "name": "Leadership Label",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "textStylePreset": "ZnJPhsShG",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Community Leadership",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:klF9JNtbQ:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "textStylePreset": "ZnJPhsShG",
+                              "children": [
+                                {
+                                  "id": "v:klF9JNtbQ:n1",
+                                  "type": "TextRun",
+                                  "text": "Community Leadership",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -300,
+                "y": -100,
+                "width": 600,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -544,
+            "y": -100,
+            "width": 1088,
+            "height": 200
+          }
+        },
+        {
+          "id": "bx08aitEt",
+          "type": "FrameNode",
+          "name": "Contact Footer",
+          "$groundNodeId": "vEu06lP_X",
+          "$scopeId": "yHxwX_gQU",
+          "fill": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+          "gap": "72px",
+          "height": "auto",
+          "layout": "stack",
+          "overflow": "clip",
+          "padding": "76px 56px 34px 56px",
+          "paddingBottom": "34px",
+          "paddingLeft": "56px",
+          "paddingRight": "56px",
+          "paddingTop": "76px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1200px",
+          "children": [
+            {
+              "id": "SJnBjQMLl",
+              "type": "FrameNode",
+              "name": "Contact Invitation",
+              "$groundNodeId": "vEu06lP_X",
+              "$scopeId": "yHxwX_gQU",
+              "gap": "26px",
+              "height": "auto",
+              "layout": "stack",
+              "maxWidth": "860px",
+              "overflow": "clip",
+              "padding": "0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "0px",
+              "position": "relative",
+              "stackAlignment": "start",
+              "stackDirection": "vertical",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "c9d4P27BH",
+                  "type": "RichTextNode",
+                  "name": "Contact Label",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "fontName": "Inter",
+                  "fontSize": "12px",
+                  "fontStyle": "normal",
+                  "fontWeight": 600,
+                  "letterSpacing": "1.4px",
+                  "textColor": "rgb(160, 160, 168)",
+                  "textTransform": "uppercase",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Let’s work together",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:c9d4P27BH:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "fontName": "Inter",
+                      "fontSize": "12px",
+                      "fontStyle": "normal",
+                      "fontWeight": 600,
+                      "letterSpacing": "1.4px",
+                      "textColor": "rgb(160, 160, 168)",
+                      "textTransform": "uppercase",
+                      "children": [
+                        {
+                          "id": "v:c9d4P27BH:n1",
+                          "type": "TextRun",
+                          "text": "Let’s work together",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "fontName": "Inter",
+                          "fontSize": "12px",
+                          "fontStyle": "normal",
+                          "fontWeight": 600,
+                          "letterSpacing": "1.4px",
+                          "textColor": "rgb(160, 160, 168)",
+                          "textTransform": "uppercase"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "RKPsvmwsP",
+                  "type": "RichTextNode",
+                  "name": "Contact Headline",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "fontName": "Inter",
+                  "fontSize": "52px",
+                  "fontStyle": "normal",
+                  "fontWeight": 800,
+                  "letterSpacing": "-2.2px",
+                  "lineHeight": "1em",
+                  "textColor": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Ready to build a brand that stands out?",
+                  "textWrap": "balance",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:RKPsvmwsP:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "fontName": "Inter",
+                      "fontSize": "52px",
+                      "fontStyle": "normal",
+                      "fontWeight": 800,
+                      "letterSpacing": "-2.2px",
+                      "lineHeight": "1em",
+                      "textColor": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)",
+                      "children": [
+                        {
+                          "id": "v:RKPsvmwsP:n1",
+                          "type": "TextRun",
+                          "text": "Ready to build a brand that stands out?",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "fontName": "Inter",
+                          "fontSize": "52px",
+                          "fontStyle": "normal",
+                          "fontWeight": 800,
+                          "letterSpacing": "-2.2px",
+                          "textColor": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "t9GC1QnoL",
+                  "type": "RichTextNode",
+                  "name": "Availability",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "lineHeight": "1.5em",
+                  "textColor": "rgb(160, 160, 168)",
+                  "height": "auto",
+                  "maxWidth": "560px",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Currently open for strategic brand identity projects and full-time creative operations roles.",
+                  "textWrap": "balance",
+                  "width": "1fr",
+                  "children": [
+                    {
+                      "id": "v:t9GC1QnoL:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "lineHeight": "1.5em",
+                      "textColor": "rgb(160, 160, 168)",
+                      "children": [
+                        {
+                          "id": "v:t9GC1QnoL:n1",
+                          "type": "TextRun",
+                          "text": "Currently open for strategic brand identity projects and full-time creative operations roles.",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "textColor": "rgb(160, 160, 168)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "RWyG2Yc8W",
+                  "type": "FrameNode",
+                  "name": "Email Okanu",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "cursor": "pointer",
+                  "fill": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)",
+                  "gap": "10px",
+                  "height": "auto",
+                  "hoverEffect": {
+                    "opacity": 0.82,
+                    "x": "0px",
+                    "y": "0px",
+                    "scale": 1,
+                    "rotate": "0deg",
+                    "skewX": "0deg",
+                    "skewY": "0deg",
+                    "transition": {
+                      "type": "tween",
+                      "ease": [
+                        0.44,
+                        0,
+                        0.56,
+                        1
+                      ],
+                      "duration": "0.2s",
+                      "delay": "0s"
+                    }
+                  },
+                  "layout": "stack",
+                  "link": {
+                    "href": "mailto:okanumegracious@gmail.com"
+                  },
+                  "overflow": "clip",
+                  "padding": "14px 20px 14px 20px",
+                  "paddingBottom": "14px",
+                  "paddingLeft": "20px",
+                  "paddingRight": "20px",
+                  "paddingTop": "14px",
+                  "position": "relative",
+                  "radius": "999px",
+                  "radiusBottomLeft": "999px",
+                  "radiusBottomRight": "999px",
+                  "radiusTopLeft": "999px",
+                  "radiusTopRight": "999px",
+                  "stackAlignment": "center",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "center",
+                  "stackWrapEnabled": false,
+                  "width": "auto",
+                  "children": [
+                    {
+                      "id": "PSxUYojgW",
+                      "type": "RichTextNode",
+                      "name": "Email Address",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "fontName": "Inter",
+                      "fontSize": "14px",
+                      "fontStyle": "normal",
+                      "fontWeight": 700,
+                      "lineHeight": "1em",
+                      "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "okanumegracious@gmail.com",
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "v:PSxUYojgW:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "fontName": "Inter",
+                          "fontSize": "14px",
+                          "fontStyle": "normal",
+                          "fontWeight": 700,
+                          "lineHeight": "1em",
+                          "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+                          "children": [
+                            {
+                              "id": "v:PSxUYojgW:n1",
+                              "type": "TextRun",
+                              "text": "okanumegracious@gmail.com",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "fontName": "Inter",
+                              "fontSize": "14px",
+                              "fontStyle": "normal",
+                              "fontWeight": 700,
+                              "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "db0E6kuva",
+              "type": "FrameNode",
+              "name": "Footer Details",
+              "$groundNodeId": "vEu06lP_X",
+              "$scopeId": "yHxwX_gQU",
+              "borderBottom": "0px",
+              "borderColor": "#303030",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderStyle": "solid",
+              "borderTop": "1px",
+              "height": "auto",
+              "layout": "stack",
+              "overflow": "visible",
+              "padding": "24px 0px 0px 0px",
+              "paddingBottom": "0px",
+              "paddingLeft": "0px",
+              "paddingRight": "0px",
+              "paddingTop": "24px",
+              "position": "relative",
+              "stackAlignment": "center",
+              "stackDirection": "horizontal",
+              "stackDistribution": "space-between",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "T3UMlbRcB",
+                  "type": "FrameNode",
+                  "name": "Design Tools",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "gap": "9px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "overflow": "visible",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "center",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "auto",
+                  "children": [
+                    {
+                      "id": "YmX3xfW8o",
+                      "type": "IconNode",
+                      "name": "Adobe Illustrator",
+                      "icon": "Adobe Illustrator",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "paginationVariants": null,
+                      "height": "auto",
+                      "position": "relative",
+                      "set": "rTgCpOIUH6tdiqNh47fL",
+                      "width": "18px",
+                      "$control__JW2ySfJQW": "#FFFFFF",
+                      "$rect": {
+                        "x": -9,
+                        "y": -100,
+                        "width": 18,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "DKZCVOuLS",
+                      "type": "RichTextNode",
+                      "name": "Tool Label",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "fontName": "Inter",
+                      "fontSize": "12px",
+                      "fontStyle": "normal",
+                      "fontWeight": 500,
+                      "textColor": "rgb(160, 160, 168)",
+                      "height": "auto",
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "Identity systems, thoughtfully built",
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "v:DKZCVOuLS:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "fontName": "Inter",
+                          "fontSize": "12px",
+                          "fontStyle": "normal",
+                          "fontWeight": 500,
+                          "textColor": "rgb(160, 160, 168)",
+                          "children": [
+                            {
+                              "id": "v:DKZCVOuLS:n1",
+                              "type": "TextRun",
+                              "text": "Identity systems, thoughtfully built",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "fontName": "Inter",
+                              "fontSize": "12px",
+                              "fontStyle": "normal",
+                              "fontWeight": 500,
+                              "textColor": "rgb(160, 160, 168)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                },
+                {
+                  "id": "wzAs5KMjL",
+                  "type": "FrameNode",
+                  "name": "Footer Links",
+                  "$groundNodeId": "vEu06lP_X",
+                  "$scopeId": "yHxwX_gQU",
+                  "gap": "20px",
+                  "height": "auto",
+                  "layout": "stack",
+                  "overflow": "visible",
+                  "padding": "0px",
+                  "paddingBottom": "0px",
+                  "paddingLeft": "0px",
+                  "paddingRight": "0px",
+                  "paddingTop": "0px",
+                  "position": "relative",
+                  "stackAlignment": "center",
+                  "stackDirection": "horizontal",
+                  "stackDistribution": "start",
+                  "stackWrapEnabled": false,
+                  "width": "auto",
+                  "children": [
+                    {
+                      "id": "aII_StroH",
+                      "type": "RichTextNode",
+                      "name": "LinkedIn",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "fontName": "Inter",
+                      "fontSize": "13px",
+                      "fontStyle": "normal",
+                      "fontWeight": 600,
+                      "textColor": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)",
+                      "height": "auto",
+                      "link": {
+                        "href": "https://www.linkedin.com",
+                        "openInNewTab": true,
+                        "smoothScroll": false,
+                        "rel": ""
+                      },
+                      "position": "relative",
+                      "tag": "p",
+                      "text": "LinkedIn",
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "v:aII_StroH:n0",
+                          "type": "TextBlock",
+                          "tag": "p",
+                          "fontName": "Inter",
+                          "fontSize": "13px",
+                          "fontStyle": "normal",
+                          "fontWeight": 600,
+                          "textColor": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)",
+                          "children": [
+                            {
+                              "id": "v:aII_StroH:n1",
+                              "type": "TextRun",
+                              "text": "LinkedIn",
+                              "bold": false,
+                              "italic": false,
+                              "inlineCode": false,
+                              "link": {
+                                "href": "https://www.linkedin.com",
+                                "openInNewTab": true,
+                                "smoothScroll": false,
+                                "rel": ""
+                              },
+                              "fontName": "Inter",
+                              "fontSize": "13px",
+                              "fontStyle": "normal",
+                              "fontWeight": 600,
+                              "textColor": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)"
+                            }
+                          ]
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    },
+                    {
+                      "id": "aYQGUMHsn",
+                      "type": "FrameNode",
+                      "name": "Back to Top",
+                      "$groundNodeId": "vEu06lP_X",
+                      "$scopeId": "yHxwX_gQU",
+                      "cursor": "pointer",
+                      "gap": "7px",
+                      "height": "auto",
+                      "hoverEffect": {
+                        "opacity": 0.7,
+                        "x": "0px",
+                        "y": "0px",
+                        "scale": 1,
+                        "rotate": "0deg",
+                        "skewX": "0deg",
+                        "skewY": "0deg",
+                        "transition": {
+                          "type": "tween",
+                          "ease": [
+                            0.44,
+                            0,
+                            0.56,
+                            1
+                          ],
+                          "duration": "0.2s",
+                          "delay": "0s"
+                        }
+                      },
+                      "layout": "stack",
+                      "overflow": "visible",
+                      "padding": "0px",
+                      "paddingBottom": "0px",
+                      "paddingLeft": "0px",
+                      "paddingRight": "0px",
+                      "paddingTop": "0px",
+                      "position": "relative",
+                      "stackAlignment": "center",
+                      "stackDirection": "horizontal",
+                      "stackDistribution": "center",
+                      "stackWrapEnabled": false,
+                      "width": "auto",
+                      "children": [
+                        {
+                          "id": "HuQcyEJUE",
+                          "type": "RichTextNode",
+                          "name": "Back to Top Label",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "fontName": "Inter",
+                          "fontSize": "13px",
+                          "fontStyle": "normal",
+                          "fontWeight": 600,
+                          "textColor": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)",
+                          "height": "auto",
+                          "position": "relative",
+                          "tag": "p",
+                          "text": "Back to Top",
+                          "width": "auto",
+                          "children": [
+                            {
+                              "id": "v:HuQcyEJUE:n0",
+                              "type": "TextBlock",
+                              "tag": "p",
+                              "fontName": "Inter",
+                              "fontSize": "13px",
+                              "fontStyle": "normal",
+                              "fontWeight": 600,
+                              "textColor": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)",
+                              "children": [
+                                {
+                                  "id": "v:HuQcyEJUE:n1",
+                                  "type": "TextRun",
+                                  "text": "Back to Top",
+                                  "bold": false,
+                                  "italic": false,
+                                  "inlineCode": false,
+                                  "fontName": "Inter",
+                                  "fontSize": "13px",
+                                  "fontStyle": "normal",
+                                  "fontWeight": 600,
+                                  "textColor": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)"
+                                }
+                              ]
+                            }
+                          ],
+                          "$rect": {
+                            "x": -100,
+                            "y": -100,
+                            "width": 200,
+                            "height": 200
+                          }
+                        },
+                        {
+                          "id": "SURHiSulf",
+                          "type": "IconNode",
+                          "name": "Up Arrow",
+                          "icon": "Arrow Up",
+                          "$groundNodeId": "vEu06lP_X",
+                          "$scopeId": "yHxwX_gQU",
+                          "paginationVariants": null,
+                          "height": "auto",
+                          "position": "relative",
+                          "set": "Y7SpbVH16cWqMhj75z1M",
+                          "width": "14px",
+                          "$control__P_DcoRcrY": "#FFFFFF",
+                          "$control__JEeZYcamG": 2,
+                          "$rect": {
+                            "x": -7,
+                            "y": -100,
+                            "width": 14,
+                            "height": 200
+                          }
+                        }
+                      ],
+                      "$rect": {
+                        "x": -100,
+                        "y": -100,
+                        "width": 200,
+                        "height": 200
+                      }
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -600,
+            "y": -100,
+            "width": 1200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1200,
+        "height": 2642
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

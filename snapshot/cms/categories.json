@@ -1,0 +1,92 @@
+{
+  "id": "AhZFhlWw9",
+  "type": "CollectionNode",
+  "name": "Categories",
+  "$groundNodeId": "AhZFhlWw9",
+  "$itemCount": 4,
+  "$parentId": "contentManagement",
+  "$scopeId": "contentManagement",
+  "variables": [
+    {
+      "id": "sKXk7WdMg",
+      "type": "string",
+      "name": "Title",
+      "initialValue": ""
+    },
+    {
+      "id": "ogsUoEhTO",
+      "type": "slug",
+      "name": "Slug",
+      "initialValue": "",
+      "associatedStringVariable": "sKXk7WdMg"
+    }
+  ],
+  "children": [
+    {
+      "id": "mRVqO_iMs",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "AhZFhlWw9",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__sKXk7WdMg": "CMS",
+      "$control__ogsUoEhTO": "cms",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "ryFqsnWWr",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "AhZFhlWw9",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__sKXk7WdMg": "Basics",
+      "$control__ogsUoEhTO": "basics",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "c9c62XooB",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "AhZFhlWw9",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__sKXk7WdMg": "Pro Tips",
+      "$control__ogsUoEhTO": "pro-tips",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "Z0iLu6fmi",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "AhZFhlWw9",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__sKXk7WdMg": "Updates",
+      "$control__ogsUoEhTO": "updates",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

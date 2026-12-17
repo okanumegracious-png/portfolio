@@ -1,0 +1,719 @@
+{
+  "id": "j031PyMQa",
+  "type": "ComponentNode",
+  "name": "Mobile Navigation Drawer",
+  "$parentId": "sn7IXw6X9",
+  "$variants": [
+    {
+      "id": "O3bIiXdFN",
+      "name": "Closed"
+    },
+    {
+      "id": "Ck8YLK3wu",
+      "name": "Open"
+    }
+  ],
+  "variables": [],
+  "children": [
+    {
+      "id": "O3bIiXdFN",
+      "type": "FrameNode",
+      "name": "Closed",
+      "$groundNodeId": "O3bIiXdFN",
+      "$isPrimary": true,
+      "$scopeId": "j031PyMQa",
+      "fill": "#FFFFFF",
+      "gap": "0px",
+      "height": "64px",
+      "layout": "stack",
+      "overflow": "hidden",
+      "padding": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "paddingRight": "0px",
+      "paddingTop": "0px",
+      "stackAlignment": "start",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "342px",
+      "children": [
+        {
+          "id": "LqNLSaye2",
+          "type": "FrameNode",
+          "name": "Drawer Links",
+          "$groundNodeId": "O3bIiXdFN",
+          "$scopeId": "j031PyMQa",
+          "gap": "0px",
+          "height": "auto",
+          "layout": "stack",
+          "padding": "8px 4px 18px 4px",
+          "paddingBottom": "18px",
+          "paddingLeft": "4px",
+          "paddingRight": "4px",
+          "paddingTop": "8px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "fcx2j9Wvj",
+              "type": "FrameNode",
+              "name": "Get in Touch",
+              "$groundNodeId": "O3bIiXdFN",
+              "$scopeId": "j031PyMQa",
+              "borderBottom": "1px",
+              "borderColor": "#EAEAEA",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderTop": "0px",
+              "cursor": "pointer",
+              "gap": "0px",
+              "height": "auto",
+              "layout": "stack",
+              "link": {
+                "href": "mailto:okanumegracious@gmail.com",
+                "openInNewTab": false,
+                "preserveParams": true
+              },
+              "padding": "15px 8px 15px 8px",
+              "paddingBottom": "15px",
+              "paddingLeft": "8px",
+              "paddingRight": "8px",
+              "paddingTop": "15px",
+              "position": "relative",
+              "stackAlignment": "center",
+              "stackDirection": "horizontal",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "xvnzwk6lD",
+                  "type": "RichTextNode",
+                  "name": "Get in Touch",
+                  "$groundNodeId": "O3bIiXdFN",
+                  "$scopeId": "j031PyMQa",
+                  "fontName": "Inter",
+                  "fontSize": "15px",
+                  "fontStyle": "normal",
+                  "fontWeight": 600,
+                  "textColor": "rgb(23, 23, 23)",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Get in Touch",
+                  "width": "auto",
+                  "children": [
+                    {
+                      "id": "v:xvnzwk6lD:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "fontName": "Inter",
+                      "fontSize": "15px",
+                      "fontStyle": "normal",
+                      "fontWeight": 600,
+                      "textColor": "rgb(23, 23, 23)",
+                      "children": [
+                        {
+                          "id": "v:xvnzwk6lD:n1",
+                          "type": "TextRun",
+                          "text": "Get in Touch",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "fontName": "Inter",
+                          "fontSize": "15px",
+                          "fontStyle": "normal",
+                          "fontWeight": 600,
+                          "textColor": "rgb(23, 23, 23)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "EBbDhiuMg",
+              "type": "FrameNode",
+              "name": "Download CV",
+              "$groundNodeId": "O3bIiXdFN",
+              "$scopeId": "j031PyMQa",
+              "borderBottom": "1px",
+              "borderColor": "#EAEAEA",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderTop": "0px",
+              "cursor": "pointer",
+              "gap": "0px",
+              "height": "auto",
+              "layout": "stack",
+              "link": {
+                "href": "https://drive.google.com/file/d/18PHJl8iCF3eJjn8Xe2hvznTeOS4NvXni/view?usp=drive_link",
+                "openInNewTab": true,
+                "preserveParams": true
+              },
+              "padding": "15px 8px 15px 8px",
+              "paddingBottom": "15px",
+              "paddingLeft": "8px",
+              "paddingRight": "8px",
+              "paddingTop": "15px",
+              "position": "relative",
+              "stackAlignment": "center",
+              "stackDirection": "horizontal",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "DrBFJevrB",
+                  "type": "RichTextNode",
+                  "name": "Download CV",
+                  "$groundNodeId": "O3bIiXdFN",
+                  "$scopeId": "j031PyMQa",
+                  "fontName": "Inter",
+                  "fontSize": "15px",
+                  "fontStyle": "normal",
+                  "fontWeight": 600,
+                  "textColor": "rgb(23, 23, 23)",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Download CV",
+                  "width": "auto",
+                  "children": [
+                    {
+                      "id": "v:DrBFJevrB:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "fontName": "Inter",
+                      "fontSize": "15px",
+                      "fontStyle": "normal",
+                      "fontWeight": 600,
+                      "textColor": "rgb(23, 23, 23)",
+                      "children": [
+                        {
+                          "id": "v:DrBFJevrB:n1",
+                          "type": "TextRun",
+                          "text": "Download CV",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "fontName": "Inter",
+                          "fontSize": "15px",
+                          "fontStyle": "normal",
+                          "fontWeight": 600,
+                          "textColor": "rgb(23, 23, 23)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "fkfB3tMrE",
+              "type": "FrameNode",
+              "name": "Chat on WhatsApp",
+              "$groundNodeId": "O3bIiXdFN",
+              "$scopeId": "j031PyMQa",
+              "borderBottom": "1px",
+              "borderColor": "#EAEAEA",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderTop": "0px",
+              "cursor": "pointer",
+              "gap": "0px",
+              "height": "auto",
+              "layout": "stack",
+              "link": {
+                "href": "https://wa.me/2348036421877",
+                "openInNewTab": true,
+                "preserveParams": true
+              },
+              "padding": "15px 8px 15px 8px",
+              "paddingBottom": "15px",
+              "paddingLeft": "8px",
+              "paddingRight": "8px",
+              "paddingTop": "15px",
+              "position": "relative",
+              "stackAlignment": "center",
+              "stackDirection": "horizontal",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "vRBrZxZHK",
+                  "type": "RichTextNode",
+                  "name": "Chat on WhatsApp",
+                  "$groundNodeId": "O3bIiXdFN",
+                  "$scopeId": "j031PyMQa",
+                  "fontName": "Inter",
+                  "fontSize": "15px",
+                  "fontStyle": "normal",
+                  "fontWeight": 600,
+                  "textColor": "rgb(23, 23, 23)",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Chat on WhatsApp",
+                  "width": "auto",
+                  "children": [
+                    {
+                      "id": "v:vRBrZxZHK:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "fontName": "Inter",
+                      "fontSize": "15px",
+                      "fontStyle": "normal",
+                      "fontWeight": 600,
+                      "textColor": "rgb(23, 23, 23)",
+                      "children": [
+                        {
+                          "id": "v:vRBrZxZHK:n1",
+                          "type": "TextRun",
+                          "text": "Chat on WhatsApp",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "fontName": "Inter",
+                          "fontSize": "15px",
+                          "fontStyle": "normal",
+                          "fontWeight": 600,
+                          "textColor": "rgb(23, 23, 23)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 342,
+        "height": 64
+      }
+    },
+    {
+      "id": "Ck8YLK3wu",
+      "type": "FrameNode",
+      "name": "Open",
+      "$groundNodeId": "Ck8YLK3wu",
+      "$isReplica": true,
+      "$originalId": "O3bIiXdFN",
+      "$scopeId": "j031PyMQa",
+      "fill": "#FFFFFF",
+      "gap": "0px",
+      "height": "auto",
+      "layout": "stack",
+      "left": "0px",
+      "overflow": "hidden",
+      "padding": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "paddingRight": "0px",
+      "paddingTop": "0px",
+      "stackAlignment": "start",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "top": "0px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "342px",
+      "children": [
+        {
+          "id": "Ck8YLK3wuLqNLSaye2",
+          "type": "FrameNode",
+          "name": "Drawer Links",
+          "$groundNodeId": "Ck8YLK3wu",
+          "$originalId": "LqNLSaye2",
+          "$replicaId": "Ck8YLK3wu",
+          "$scopeId": "j031PyMQa",
+          "gap": "0px",
+          "height": "auto",
+          "layout": "stack",
+          "padding": "8px 4px 18px 4px",
+          "paddingBottom": "18px",
+          "paddingLeft": "4px",
+          "paddingRight": "4px",
+          "paddingTop": "8px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "visible": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "Ck8YLK3wufcx2j9Wvj",
+              "type": "FrameNode",
+              "name": "Get in Touch",
+              "$groundNodeId": "Ck8YLK3wu",
+              "$originalId": "fcx2j9Wvj",
+              "$replicaId": "Ck8YLK3wu",
+              "$scopeId": "j031PyMQa",
+              "borderBottom": "1px",
+              "borderColor": "#EAEAEA",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderTop": "0px",
+              "cursor": "pointer",
+              "gap": "0px",
+              "height": "auto",
+              "layout": "stack",
+              "link": {
+                "href": "mailto:okanumegracious@gmail.com",
+                "openInNewTab": false,
+                "preserveParams": true
+              },
+              "padding": "15px 8px 15px 8px",
+              "paddingBottom": "15px",
+              "paddingLeft": "8px",
+              "paddingRight": "8px",
+              "paddingTop": "15px",
+              "position": "relative",
+              "stackAlignment": "center",
+              "stackDirection": "horizontal",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "visible": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "Ck8YLK3wuxvnzwk6lD",
+                  "type": "RichTextNode",
+                  "name": "Get in Touch",
+                  "$groundNodeId": "Ck8YLK3wu",
+                  "$originalId": "xvnzwk6lD",
+                  "$replicaId": "Ck8YLK3wu",
+                  "$scopeId": "j031PyMQa",
+                  "fontName": "Inter",
+                  "fontSize": "15px",
+                  "fontStyle": "normal",
+                  "fontWeight": 600,
+                  "textColor": "rgb(23, 23, 23)",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Get in Touch",
+                  "width": "auto",
+                  "children": [
+                    {
+                      "id": "v:Ck8YLK3wuxvnzwk6lD:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "fontName": "Inter",
+                      "fontSize": "15px",
+                      "fontStyle": "normal",
+                      "fontWeight": 600,
+                      "textColor": "rgb(23, 23, 23)",
+                      "children": [
+                        {
+                          "id": "v:Ck8YLK3wuxvnzwk6lD:n1",
+                          "type": "TextRun",
+                          "text": "Get in Touch",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "fontName": "Inter",
+                          "fontSize": "15px",
+                          "fontStyle": "normal",
+                          "fontWeight": 600,
+                          "textColor": "rgb(23, 23, 23)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "Ck8YLK3wuEBbDhiuMg",
+              "type": "FrameNode",
+              "name": "Download CV",
+              "$groundNodeId": "Ck8YLK3wu",
+              "$originalId": "EBbDhiuMg",
+              "$replicaId": "Ck8YLK3wu",
+              "$scopeId": "j031PyMQa",
+              "borderBottom": "1px",
+              "borderColor": "#EAEAEA",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderTop": "0px",
+              "cursor": "pointer",
+              "gap": "0px",
+              "height": "auto",
+              "layout": "stack",
+              "link": {
+                "href": "https://drive.google.com/file/d/18PHJl8iCF3eJjn8Xe2hvznTeOS4NvXni/view?usp=drive_link",
+                "openInNewTab": true,
+                "preserveParams": true
+              },
+              "padding": "15px 8px 15px 8px",
+              "paddingBottom": "15px",
+              "paddingLeft": "8px",
+              "paddingRight": "8px",
+              "paddingTop": "15px",
+              "position": "relative",
+              "stackAlignment": "center",
+              "stackDirection": "horizontal",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "visible": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "Ck8YLK3wuDrBFJevrB",
+                  "type": "RichTextNode",
+                  "name": "Download CV",
+                  "$groundNodeId": "Ck8YLK3wu",
+                  "$originalId": "DrBFJevrB",
+                  "$replicaId": "Ck8YLK3wu",
+                  "$scopeId": "j031PyMQa",
+                  "fontName": "Inter",
+                  "fontSize": "15px",
+                  "fontStyle": "normal",
+                  "fontWeight": 600,
+                  "textColor": "rgb(23, 23, 23)",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Download CV",
+                  "width": "auto",
+                  "children": [
+                    {
+                      "id": "v:Ck8YLK3wuDrBFJevrB:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "fontName": "Inter",
+                      "fontSize": "15px",
+                      "fontStyle": "normal",
+                      "fontWeight": 600,
+                      "textColor": "rgb(23, 23, 23)",
+                      "children": [
+                        {
+                          "id": "v:Ck8YLK3wuDrBFJevrB:n1",
+                          "type": "TextRun",
+                          "text": "Download CV",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "fontName": "Inter",
+                          "fontSize": "15px",
+                          "fontStyle": "normal",
+                          "fontWeight": 600,
+                          "textColor": "rgb(23, 23, 23)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "Ck8YLK3wufkfB3tMrE",
+              "type": "FrameNode",
+              "name": "Chat on WhatsApp",
+              "$groundNodeId": "Ck8YLK3wu",
+              "$originalId": "fkfB3tMrE",
+              "$replicaId": "Ck8YLK3wu",
+              "$scopeId": "j031PyMQa",
+              "borderBottom": "1px",
+              "borderColor": "#EAEAEA",
+              "borderLeft": "0px",
+              "borderRight": "0px",
+              "borderTop": "0px",
+              "cursor": "pointer",
+              "gap": "0px",
+              "height": "auto",
+              "layout": "stack",
+              "link": {
+                "href": "https://wa.me/2348036421877",
+                "openInNewTab": true,
+                "preserveParams": true
+              },
+              "padding": "15px 8px 15px 8px",
+              "paddingBottom": "15px",
+              "paddingLeft": "8px",
+              "paddingRight": "8px",
+              "paddingTop": "15px",
+              "position": "relative",
+              "stackAlignment": "center",
+              "stackDirection": "horizontal",
+              "stackDistribution": "start",
+              "stackWrapEnabled": false,
+              "visible": false,
+              "width": "1fr",
+              "children": [
+                {
+                  "id": "Ck8YLK3wuvRBrZxZHK",
+                  "type": "RichTextNode",
+                  "name": "Chat on WhatsApp",
+                  "$groundNodeId": "Ck8YLK3wu",
+                  "$originalId": "vRBrZxZHK",
+                  "$replicaId": "Ck8YLK3wu",
+                  "$scopeId": "j031PyMQa",
+                  "fontName": "Inter",
+                  "fontSize": "15px",
+                  "fontStyle": "normal",
+                  "fontWeight": 600,
+                  "textColor": "rgb(23, 23, 23)",
+                  "height": "auto",
+                  "position": "relative",
+                  "tag": "p",
+                  "text": "Chat on WhatsApp",
+                  "visible": false,
+                  "width": "auto",
+                  "children": [
+                    {
+                      "id": "v:Ck8YLK3wuvRBrZxZHK:n0",
+                      "type": "TextBlock",
+                      "tag": "p",
+                      "fontName": "Inter",
+                      "fontSize": "15px",
+                      "fontStyle": "normal",
+                      "fontWeight": 600,
+                      "textColor": "rgb(23, 23, 23)",
+                      "children": [
+                        {
+                          "id": "v:Ck8YLK3wuvRBrZxZHK:n1",
+                          "type": "TextRun",
+                          "text": "Chat on WhatsApp",
+                          "bold": false,
+                          "italic": false,
+                          "inlineCode": false,
+                          "fontName": "Inter",
+                          "fontSize": "15px",
+                          "fontStyle": "normal",
+                          "fontWeight": 600,
+                          "textColor": "rgb(23, 23, 23)"
+                        }
+                      ]
+                    }
+                  ],
+                  "$rect": {
+                    "x": -100,
+                    "y": -100,
+                    "width": 200,
+                    "height": 200
+                  }
+                }
+              ],
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 342,
+        "height": 200
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

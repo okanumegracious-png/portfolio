@@ -1,0 +1,351 @@
+{
+  "id": "VPgX40tGp",
+  "type": "ComponentNode",
+  "name": "Project Card",
+  "$parentId": "sn7IXw6X9",
+  "$variants": [
+    {
+      "id": "VgRonS6Li",
+      "name": "Default"
+    }
+  ],
+  "variables": [
+    {
+      "id": "JzmqaOfWF",
+      "type": "string",
+      "optional": false,
+      "name": "De Empirez",
+      "initialValue": "De Empirez",
+      "fallbackValue": "initialValue"
+    },
+    {
+      "id": "hY9kwpjSZ",
+      "name": "Meta",
+      "type": "string",
+      "initialValue": "Music Band / 2026",
+      "fallbackValue": "initialValue",
+      "optional": false
+    },
+    {
+      "id": "puHU7bdcB",
+      "name": "Thumbnail Color",
+      "type": "color",
+      "initialValue": "#D6E5DD"
+    },
+    {
+      "id": "RY3matAlp",
+      "type": "link",
+      "name": "Link"
+    },
+    {
+      "id": "c1bh46iwx",
+      "name": "Scope",
+      "type": "string",
+      "initialValue": "Brand Identity & Visual Systems",
+      "optional": false
+    },
+    {
+      "id": "LNCXYrsYq",
+      "name": "Description",
+      "type": "string",
+      "initialValue": "A thoughtful identity system built to communicate with clarity and confidence.",
+      "options": {
+        "displayTextArea": true
+      },
+      "optional": false
+    },
+    {
+      "id": "DcWLUXP8U",
+      "name": "Project Image",
+      "type": "image",
+      "initialValue": "data:framer/asset-reference,dynoOPDdL8ck1pzuUg34WMS5I.jpg?originalFilename=Backup_of_De+empirez+1-44-1.jpg&width=1509&height=1133"
+    }
+  ],
+  "$control__JzmqaOfWF": "De Empirez",
+  "$control__hY9kwpjSZ": "Music Band / 2026",
+  "$control__c1bh46iwx": "Brand Identity & Visual Systems",
+  "$control__LNCXYrsYq": "A thoughtful identity system built to communicate with clarity and confidence.",
+  "children": [
+    {
+      "id": "VgRonS6Li",
+      "type": "FrameNode",
+      "name": "Default",
+      "$groundNodeId": "VgRonS6Li",
+      "$isPrimary": true,
+      "$scopeId": "VPgX40tGp",
+      "cursor": "pointer",
+      "fill": "var(--token-43cb6b87-9c68-4b94-97fb-88c8b24b04bf)",
+      "gap": "15px",
+      "height": "auto",
+      "layout": "stack",
+      "overflow": "visible",
+      "padding": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "paddingRight": "0px",
+      "paddingTop": "0px",
+      "stackAlignment": "start",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "top": "3px",
+      "transition": {
+        "type": "spring",
+        "duration": "0.4s",
+        "bounce": 0.2,
+        "delay": "0s"
+      },
+      "width": "470px",
+      "children": [
+        {
+          "id": "NPqcvwJsM",
+          "type": "FrameNode",
+          "name": "Project Thumbnail",
+          "$groundNodeId": "VgRonS6Li",
+          "$scopeId": "VPgX40tGp",
+          "fill": {
+            "type": "reference",
+            "id": "DcWLUXP8U",
+            "providerId": "VPgX40tGp"
+          },
+          "gap": "0px",
+          "height": "310px",
+          "hoverEffect": {
+            "opacity": 1,
+            "x": "0px",
+            "y": "0px",
+            "scale": 1.02,
+            "rotate": "0deg",
+            "skewX": "0deg",
+            "skewY": "0deg",
+            "transition": {
+              "type": "tween",
+              "ease": [
+                0.44,
+                0,
+                0.56,
+                1
+              ],
+              "duration": "0.25s",
+              "delay": "0s"
+            }
+          },
+          "layout": "stack",
+          "onTap": [
+            {
+              "action": "SET_VARIANT",
+              "controls": {
+                "variant": "VgRonS6Li"
+              }
+            }
+          ],
+          "overflow": "clip",
+          "padding": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "paddingTop": "0px",
+          "position": "relative",
+          "radius": "6px",
+          "radiusBottomLeft": "6px",
+          "radiusBottomRight": "6px",
+          "radiusTopLeft": "6px",
+          "radiusTopRight": "6px",
+          "stackAlignment": "center",
+          "stackDirection": "horizontal",
+          "stackDistribution": "center",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "$rect": {
+            "x": -100,
+            "y": -155,
+            "width": 200,
+            "height": 310
+          }
+        },
+        {
+          "id": "YcZDsN7X6",
+          "type": "FrameNode",
+          "name": "Project Details",
+          "$groundNodeId": "VgRonS6Li",
+          "$scopeId": "VPgX40tGp",
+          "height": "auto",
+          "layout": "stack",
+          "overflow": "visible",
+          "padding": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "paddingTop": "0px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "horizontal",
+          "stackDistribution": "space-between",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "Bp16LYFNh",
+              "type": "RichTextNode",
+              "name": "Project Title",
+              "$groundNodeId": "VgRonS6Li",
+              "$scopeId": "VPgX40tGp",
+              "fontName": "Inter",
+              "fontSize": "17px",
+              "fontStyle": "normal",
+              "fontWeight": 700,
+              "letterSpacing": "-0.3px",
+              "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+              "height": "auto",
+              "position": "relative",
+              "tag": "p",
+              "text": {
+                "type": "reference",
+                "id": "JzmqaOfWF",
+                "providerId": "VPgX40tGp"
+              },
+              "width": "auto",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "zpshzxU_V",
+              "type": "RichTextNode",
+              "name": "Project Meta",
+              "$groundNodeId": "VgRonS6Li",
+              "$scopeId": "VPgX40tGp",
+              "fontName": "Inter",
+              "fontSize": "12px",
+              "fontStyle": "normal",
+              "fontWeight": 500,
+              "letterSpacing": "0.2px",
+              "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+              "height": "auto",
+              "position": "relative",
+              "tag": "p",
+              "text": {
+                "type": "reference",
+                "id": "hY9kwpjSZ",
+                "providerId": "VPgX40tGp"
+              },
+              "width": "auto",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        },
+        {
+          "id": "Jtp1T4hnf",
+          "type": "FrameNode",
+          "name": "Case Study Detail",
+          "$groundNodeId": "VgRonS6Li",
+          "$scopeId": "VPgX40tGp",
+          "gap": "7px",
+          "height": "auto",
+          "layout": "stack",
+          "overflow": "clip",
+          "padding": "0px",
+          "paddingBottom": "0px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px",
+          "paddingTop": "0px",
+          "position": "relative",
+          "stackAlignment": "start",
+          "stackDirection": "vertical",
+          "stackDistribution": "start",
+          "stackWrapEnabled": false,
+          "width": "1fr",
+          "children": [
+            {
+              "id": "uy562aFys",
+              "type": "RichTextNode",
+              "name": "Project Scope",
+              "$groundNodeId": "VgRonS6Li",
+              "$scopeId": "VPgX40tGp",
+              "fontName": "Inter",
+              "fontSize": "12px",
+              "fontStyle": "normal",
+              "fontWeight": 600,
+              "letterSpacing": "0.3px",
+              "lineHeight": "1.35em",
+              "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+              "height": "auto",
+              "position": "relative",
+              "tag": "p",
+              "text": {
+                "type": "reference",
+                "id": "c1bh46iwx",
+                "providerId": "VPgX40tGp"
+              },
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            },
+            {
+              "id": "ygAZh1aFL",
+              "type": "RichTextNode",
+              "name": "Project Description",
+              "$groundNodeId": "VgRonS6Li",
+              "$scopeId": "VPgX40tGp",
+              "fontSize": "13px",
+              "lineHeight": "1.45em",
+              "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+              "height": "auto",
+              "position": "relative",
+              "tag": "p",
+              "text": {
+                "type": "reference",
+                "id": "LNCXYrsYq",
+                "providerId": "VPgX40tGp"
+              },
+              "textWrap": "balance",
+              "width": "1fr",
+              "$rect": {
+                "x": -100,
+                "y": -100,
+                "width": 200,
+                "height": 200
+              }
+            }
+          ],
+          "$rect": {
+            "x": -100,
+            "y": -100,
+            "width": 200,
+            "height": 200
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 3,
+        "width": 470,
+        "height": 200
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

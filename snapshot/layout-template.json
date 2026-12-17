@@ -1,0 +1,65 @@
+{
+  "id": "MPQ2jpdBI",
+  "type": "LayoutTemplateNode",
+  "name": "Template",
+  "$breakpoints": [
+    {
+      "id": "ypOaW7AWS",
+      "name": "Desktop"
+    }
+  ],
+  "$parentId": "sn7IXw6X9",
+  "variables": [],
+  "children": [
+    {
+      "id": "ypOaW7AWS",
+      "type": "FrameNode",
+      "name": "Desktop",
+      "$groundNodeId": "ypOaW7AWS",
+      "$isPrimary": true,
+      "$scopeId": "MPQ2jpdBI",
+      "gap": "0px",
+      "height": "1000px",
+      "layout": "stack",
+      "overflow": "clip",
+      "padding": "0px",
+      "paddingBottom": "0px",
+      "paddingLeft": "0px",
+      "paddingRight": "0px",
+      "paddingTop": "0px",
+      "stackAlignment": "center",
+      "stackDirection": "vertical",
+      "stackDistribution": "start",
+      "stackWrapEnabled": false,
+      "width": "1200px",
+      "children": [
+        {
+          "id": "EjljWfC7o",
+          "type": "PlaceholderNode",
+          "$groundNodeId": "ypOaW7AWS",
+          "$scopeId": "MPQ2jpdBI",
+          "name": null,
+          "position": "relative",
+          "$rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        }
+      ],
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1200,
+        "height": 1000
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

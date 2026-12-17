@@ -1,0 +1,622 @@
+{
+  "id": "DVEmRlHoh",
+  "type": "CollectionNode",
+  "name": "Works & Collateral",
+  "$groundNodeId": "DVEmRlHoh",
+  "$itemCount": 34,
+  "$parentId": "contentManagement",
+  "$scopeId": "contentManagement",
+  "variables": [
+    {
+      "name": "Title",
+      "type": "string",
+      "initialValue": "",
+      "id": "DKYeQ_0xG"
+    },
+    {
+      "type": "slug",
+      "name": "Slug",
+      "initialValue": "",
+      "associatedStringVariable": "DKYeQ_0xG",
+      "id": "OvPbOua_I"
+    },
+    {
+      "type": "image",
+      "name": "Image",
+      "id": "AW79mJzUh"
+    },
+    {
+      "type": "string",
+      "name": "Category",
+      "initialValue": "",
+      "id": "Oh4JiOfB1"
+    }
+  ],
+  "visible": false,
+  "children": [
+    {
+      "id": "acLLyQ5Lr",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "The Race Movie Cover",
+      "$control__OvPbOua_I": "the-race-movie-cover",
+      "$control__AW79mJzUh": "data:framer/asset-reference,gQi9VNoNO6Rsa2TNlJTFBi8Pnao.jpg?originalFilename=20231103_142021.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Print & Promotional",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "DtxjYvXBJ",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Asusu-Igbo Book Cover",
+      "$control__OvPbOua_I": "asusu-igbo-book-cover",
+      "$control__AW79mJzUh": "data:framer/asset-reference,yerQNsOfwl2Lz1MCnuJm3IIZzWY.jpg?originalFilename=asusu+igbo+book-2.jpg&width=2100&height=3000",
+      "$control__Oh4JiOfB1": "Print & Promotional",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "BVpiokdUf",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Burial Poster",
+      "$control__OvPbOua_I": "burial-poster-2",
+      "$control__AW79mJzUh": "data:framer/asset-reference,YfBEJfvYlxFLjIN1v0C7QGVQcKQ.jpg?originalFilename=Poster+Mrs+Ugoagwu.jpg&width=3508&height=5160",
+      "$control__Oh4JiOfB1": "Print & Promotional",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "INCrU52dr",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Burial Poster",
+      "$control__OvPbOua_I": "burial-poster",
+      "$control__AW79mJzUh": "data:framer/asset-reference,eECkdXH2eCcMKNJQtrngNBnY2k.jpg?originalFilename=mpanyi+poster.jpg&width=4972&height=6149",
+      "$control__Oh4JiOfB1": "Print & Promotional",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "L0nimWFh6",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Aging with Arthritis",
+      "$control__OvPbOua_I": "aging-with-arthritis",
+      "$control__AW79mJzUh": "data:framer/asset-reference,7leQTf0yZuf2x1vzwPoM7cbpP4.jpg?originalFilename=Aging+Cover+PaperBack.jpg&width=2473&height=1850",
+      "$control__Oh4JiOfB1": "Print & Promotional",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "jJTcqwdIa",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Broken Algorithm Movie Cover",
+      "$control__OvPbOua_I": "broken-algorithm-movie-cover",
+      "$control__AW79mJzUh": "data:framer/asset-reference,QXyEWssBARIBlJh43ExWHSwOl3Q.jpg?originalFilename=20231103_013853.jpg&width=1280&height=1920",
+      "$control__Oh4JiOfB1": "Print & Promotional",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "PMgEkeeGA",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Conquer Diabetes Print",
+      "$control__OvPbOua_I": "conquer-diabetes-print",
+      "$control__AW79mJzUh": "data:framer/asset-reference,zodVRIj39VBJRn80RZJN82YPs.jpg?originalFilename=1680070089237.jpg&width=720&height=1080",
+      "$control__Oh4JiOfB1": "Print & Promotional",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "DgVBNlC0r",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Norte Dame Logo",
+      "$control__OvPbOua_I": "norte-dame-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,31sOO7ypBAPkqyI7EDHzy0tvw24.jpg?originalFilename=20231110_155941.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "USSSOJ5PU",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Traverse Logo",
+      "$control__OvPbOua_I": "traverse-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,DoHQD05wdXQenxEJXxqmKZMU8A.jpg?originalFilename=20231028_153241.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "tZeE6JUNz",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Tazza",
+      "$control__OvPbOua_I": "tazza",
+      "$control__AW79mJzUh": "data:framer/asset-reference,1WAqV59Ojl7I26fDvhNx9ccm6E.jpg?originalFilename=20231026_152540.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "BAoxdOdNB",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Onward Logo",
+      "$control__OvPbOua_I": "onward-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,4BPV5HEJq2ME9NvXHj6e0k5EA.jpg?originalFilename=20231024_141806.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "rOiSdofVk",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "TXT Logo",
+      "$control__OvPbOua_I": "txt-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,SLWrgA8jzEck316BmXP12yCfCmo.jpg?originalFilename=20231013_232922.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "UmDzhyIBW",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Hyperfoil Logo",
+      "$control__OvPbOua_I": "hyperfoil-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,spxEN20NNz4qa77eEyikOmeI.jpg?originalFilename=20231012_123605.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "Gb3ZpZRM9",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Nuserla Logo",
+      "$control__OvPbOua_I": "nuserla-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,PS1BBN85vaw4mDCTe6g8iYNM7E.jpg?originalFilename=20231009_232623.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "q7oW6WAFz",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": " Audiolib Logo",
+      "$control__OvPbOua_I": "audiolib-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,5fgogyrJAoaAywjZIaXsUeJaou4.jpg?originalFilename=20231009_215731.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "VipNDNKBQ",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Florers Logo",
+      "$control__OvPbOua_I": "florers-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,c9ivndz46scxum7rjKjj2CYJSjI.jpg?originalFilename=20231009_210108.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "ptH1wqUdt",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Axis Logo",
+      "$control__OvPbOua_I": "axis-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,nRVPRAbigf3xgmeRxMQKFUAjQ.jpg?originalFilename=20231018_113713.jpg&width=3264&height=2176",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "C9q2nXFE3",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Plorer Logo",
+      "$control__OvPbOua_I": "plorer-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,fyFQKUpGqAlSyxEEoEHPOgXxd9w.jpg?originalFilename=20231005_011054.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "GKOl_ZZNB",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Freight First Logo",
+      "$control__OvPbOua_I": "freight-first-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,tgevBVAIs7VAYQxcfGhqjJguFDg.jpg?originalFilename=20230918_164611.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "OtTWP9Slr",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Zelda Guide Logo",
+      "$control__OvPbOua_I": "zelda-guide-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,lY701j6lVQV8u9gJopNhO9IZM.jpg?originalFilename=20230916_163833.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "VaFZXvC0u",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Novo Logo",
+      "$control__OvPbOua_I": "novo-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,sJtBorUey2w3bwQXYuT8xigGA7Y.jpg?originalFilename=20230915_184948.jpg&width=3264&height=2040",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "I0YaczGRj",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Alison Cosmetics Logo",
+      "$control__OvPbOua_I": "alison-cosmetics-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,SdYp1XLznf6fHZnS7WRpPcV57w.jpg?originalFilename=20230915_165936.jpg&width=3264&height=2040",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "iHA6Y3HMC",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "InstaDeep Logo",
+      "$control__OvPbOua_I": "instadeep-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,txru1cZ3AngtCnb4fstPV4PMuI.jpg?originalFilename=20230909_181927.jpg&width=3264&height=2040",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "SCCy6IHIp",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "De Empirez",
+      "$control__OvPbOua_I": "de-empirez",
+      "$control__AW79mJzUh": "data:framer/asset-reference,EWVWUzWLZjx6xwjVda8IcOCpglY.jpg?originalFilename=De+Empirez+LOGO.jpg&width=720&height=720",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "z7HOQA3d7",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Peach Payment Logo",
+      "$control__OvPbOua_I": "peach-payment-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,mRZo93mR8822MLQiY3eLvEfFc.jpg?originalFilename=20230909_180107.jpg&width=3264&height=2040",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "aNHvk1YP6",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Bluxies Logo",
+      "$control__OvPbOua_I": "bluxies",
+      "$control__AW79mJzUh": "data:framer/asset-reference,HjTzGXlBXu3kbpSAg5xQBzrlZA.jpg?originalFilename=20230908_193823.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "wnllfaBUQ",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Stimulus Logo",
+      "$control__OvPbOua_I": "stimulus-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,Ho6SVYm970sf8D7nER88PnbmI.jpg?originalFilename=20230908_085024.jpg&width=1280&height=1280",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "SRIcFDH7r",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "D-Squared Logo",
+      "$control__OvPbOua_I": "d-squared",
+      "$control__AW79mJzUh": "data:framer/asset-reference,uwNWH3IS8Wvu3hEImqhF0MxAgGE.jpg?originalFilename=20230908_055904.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "LP6oKTFaL",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "E4 Logo",
+      "$control__OvPbOua_I": "e4-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,C9tqXWTq6iAi8wrARJqygGOOCM.jpg?originalFilename=20230906_111451.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "ArfMA8gwF",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "The Power House Logo",
+      "$control__OvPbOua_I": "powerhouse-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,MeVJzGMQdLzKFAlHhw34aQklUM.jpg?originalFilename=20230906_124325.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "y9t620CIZ",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Urnout Logo",
+      "$control__OvPbOua_I": "urnout-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,k9fmOkTX4dVTmhuN3m6zwpjZszY.jpg?originalFilename=20230905_213451.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "S_TNNzK_L",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "DADTO Logo ",
+      "$control__OvPbOua_I": "dadto-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,76zVp0qFmXQaPx5E7D29AeoGOhU.jpg?originalFilename=DADTO+BRAND+MARK.jpg&width=1026&height=939",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "yKPTYgX1Z",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Nigeria Aerospace Commision",
+      "$control__OvPbOua_I": "nigeria-aerospace-commision",
+      "$control__AW79mJzUh": "data:framer/asset-reference,vql23ITP81UIz9vXjESEPoOFYrk.jpg?originalFilename=20230830_201225.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "acLv8eyC5",
+      "type": "CollectionItemNode",
+      "$groundNodeId": "DVEmRlHoh",
+      "$scopeId": "contentManagement",
+      "name": null,
+      "$control__DKYeQ_0xG": "Houston Cosmopolitan Logo",
+      "$control__OvPbOua_I": "houston-cosmopolitan-logo",
+      "$control__AW79mJzUh": "data:framer/asset-reference,ZAUjgF7elZ6Ui8YQovvn3oeJmr0.jpg?originalFilename=20230829_145930.jpg&width=3264&height=3264",
+      "$control__Oh4JiOfB1": "Logo",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}
