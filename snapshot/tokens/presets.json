@@ -1,0 +1,372 @@
+{
+  "id": "presets",
+  "type": "PresetsListNode",
+  "$parentId": "sn7IXw6X9",
+  "name": null,
+  "children": [
+    {
+      "id": "ZnJPhsShG",
+      "type": "TextStylePresetNode",
+      "name": "Overline",
+      "breakpoint": {
+        "default": {
+          "minWidth": "0px",
+          "fontSize": "12px",
+          "letterSpacing": "1.4px",
+          "paragraphSpacing": "20px"
+        }
+      },
+      "fontName": "Inter",
+      "fontSize": "12px",
+      "fontStyle": "normal",
+      "fontWeight": 600,
+      "letterSpacing": "1.4px",
+      "openTypeFontFeatures": {
+        "blwf": "on",
+        "cv03": "on",
+        "cv04": "on",
+        "cv09": "on",
+        "cv11": "on"
+      },
+      "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+      "textTransform": "uppercase",
+      "paragraphSpacing": 20,
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "euFZRJPAm",
+      "type": "TextStylePresetNode",
+      "name": "Display",
+      "breakpoint": {
+        "default": {
+          "minWidth": "0px",
+          "fontSize": "72px",
+          "letterSpacing": "-3px",
+          "lineHeight": "0.98em",
+          "paragraphSpacing": "0px"
+        }
+      },
+      "fontName": "Inter",
+      "fontSize": "72px",
+      "fontStyle": "normal",
+      "fontWeight": 800,
+      "letterSpacing": "-3px",
+      "lineHeight": "0.98em",
+      "openTypeFontFeatures": {
+        "blwf": "on",
+        "cv03": "on",
+        "cv04": "on",
+        "cv09": "on",
+        "cv11": "on"
+      },
+      "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+      "paragraphSpacing": 0,
+      "tag": "h1",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "SaWJ13QrF",
+      "type": "TextStylePresetNode",
+      "name": "Heading",
+      "breakpoint": {
+        "default": {
+          "minWidth": "0px",
+          "fontSize": "34px",
+          "letterSpacing": "-1.2px",
+          "lineHeight": "1.05em",
+          "paragraphSpacing": "40px"
+        }
+      },
+      "fontName": "Inter",
+      "fontSize": "34px",
+      "fontStyle": "normal",
+      "fontWeight": 700,
+      "letterSpacing": "-1.2px",
+      "lineHeight": "1.05em",
+      "openTypeFontFeatures": {
+        "blwf": "on",
+        "cv03": "on",
+        "cv04": "on",
+        "cv09": "on",
+        "cv11": "on"
+      },
+      "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+      "paragraphSpacing": 40,
+      "tag": "h2",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "A9BBwWA5U",
+      "type": "TextStylePresetNode",
+      "breakpoint": {
+        "default": {
+          "minWidth": "0px",
+          "fontSize": "26px",
+          "letterSpacing": "-0.04em",
+          "lineHeight": "1.4em",
+          "paragraphSpacing": "40px"
+        }
+      },
+      "fontName": "Inter",
+      "fontSize": "26px",
+      "fontStyle": "normal",
+      "fontWeight": 700,
+      "letterSpacing": "-0.04em",
+      "lineHeight": "1.4em",
+      "openTypeFontFeatures": {
+        "blwf": "on",
+        "cv03": "on",
+        "cv04": "on",
+        "cv09": "on",
+        "cv11": "on"
+      },
+      "textColor": "#000",
+      "name": null,
+      "paragraphSpacing": 40,
+      "tag": "h3",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "TksKpLS1e",
+      "type": "TextStylePresetNode",
+      "breakpoint": {
+        "default": {
+          "minWidth": "0px",
+          "fontSize": "22px",
+          "letterSpacing": "-0.04em",
+          "lineHeight": "1.4em",
+          "paragraphSpacing": "40px"
+        }
+      },
+      "fontName": "Inter",
+      "fontSize": "22px",
+      "fontStyle": "normal",
+      "fontWeight": 700,
+      "letterSpacing": "-0.04em",
+      "lineHeight": "1.4em",
+      "openTypeFontFeatures": {
+        "blwf": "on",
+        "cv03": "on",
+        "cv04": "on",
+        "cv09": "on",
+        "cv11": "on"
+      },
+      "textColor": "#000",
+      "name": null,
+      "paragraphSpacing": 40,
+      "tag": "h4",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "pCCgNqb7_",
+      "type": "TextStylePresetNode",
+      "breakpoint": {
+        "default": {
+          "minWidth": "0px",
+          "fontSize": "18px",
+          "letterSpacing": "-0.04em",
+          "lineHeight": "1.4em",
+          "paragraphSpacing": "40px"
+        }
+      },
+      "fontName": "Inter",
+      "fontSize": "18px",
+      "fontStyle": "normal",
+      "fontWeight": 700,
+      "letterSpacing": "-0.04em",
+      "lineHeight": "1.4em",
+      "openTypeFontFeatures": {
+        "blwf": "on",
+        "cv03": "on",
+        "cv04": "on",
+        "cv09": "on",
+        "cv11": "on"
+      },
+      "textColor": "#000",
+      "name": null,
+      "paragraphSpacing": 40,
+      "tag": "h5",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "Ve88OLYjy",
+      "type": "TextStylePresetNode",
+      "breakpoint": {
+        "default": {
+          "minWidth": "0px",
+          "letterSpacing": "-0.02em",
+          "lineHeight": "1.4em",
+          "paragraphSpacing": "40px"
+        }
+      },
+      "fontName": "Inter",
+      "fontStyle": "normal",
+      "fontWeight": 600,
+      "letterSpacing": "-0.02em",
+      "lineHeight": "1.4em",
+      "openTypeFontFeatures": {
+        "blwf": "on",
+        "cv03": "on",
+        "cv04": "on",
+        "cv09": "on",
+        "cv11": "on"
+      },
+      "textColor": "#000",
+      "name": null,
+      "paragraphSpacing": 40,
+      "tag": "h6",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "IAGktIJhQ",
+      "type": "TextStylePresetNode",
+      "name": "Body",
+      "breakpoint": {
+        "default": {
+          "minWidth": "0px",
+          "fontSize": "17px",
+          "letterSpacing": "-0.1px",
+          "lineHeight": "1.55em",
+          "paragraphSpacing": "20px"
+        }
+      },
+      "fontSize": "17px",
+      "letterSpacing": "-0.1px",
+      "lineHeight": "1.55em",
+      "openTypeFontFeatures": {
+        "blwf": "on",
+        "cv03": "on",
+        "cv04": "on",
+        "cv09": "on",
+        "cv11": "on"
+      },
+      "textColor": "var(--token-077cb1fc-baec-45f0-b45d-81cbe467286d)",
+      "paragraphSpacing": 20,
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "GJaxRcs1B",
+      "type": "TextStylePresetNode",
+      "name": "Small",
+      "breakpoint": {
+        "default": {
+          "minWidth": "0px",
+          "fontSize": "13px",
+          "letterSpacing": "0px",
+          "lineHeight": "1.35em",
+          "paragraphSpacing": "20px"
+        }
+      },
+      "fontName": "Inter",
+      "fontSize": "13px",
+      "fontStyle": "normal",
+      "fontWeight": 500,
+      "letterSpacing": "0px",
+      "lineHeight": "1.35em",
+      "openTypeFontFeatures": {
+        "blwf": "on",
+        "cv03": "on",
+        "cv04": "on",
+        "cv09": "on",
+        "cv11": "on"
+      },
+      "textColor": "var(--token-e0f0e1a6-20d3-4924-807f-dca3bdc61c57)",
+      "paragraphSpacing": 20,
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "AabpfRYx_",
+      "type": "LinkStylePresetNode",
+      "link": {
+        "textColor": "rgb(255, 255, 255)",
+        "hover": {},
+        "current": {}
+      },
+      "name": null,
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "bhsM1xq3w",
+      "type": "InlineCodeStylePresetNode",
+      "name": null,
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "NSdrcNqK3",
+      "type": "LinkStylePresetNode",
+      "name": "Link 2",
+      "link": {
+        "textColor": "#0099ff",
+        "hover": {},
+        "current": {}
+      },
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

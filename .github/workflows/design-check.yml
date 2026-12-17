@@ -1,0 +1,44 @@
+name: Design check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  security-events: write # needed to upload SARIF to code scanning
+
+jobs:
+  impeccable:
+    name: Impeccable detector
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Scan mirrored pages
+        run: |
+          files=$(git ls-files 'site/*.html' 'site/**/*.html')
+          if [ -z "$files" ]; then
+            echo "No mirrored HTML pages tracked yet - skipping scan."
+            echo '{"version":"2.1.0","$schema":"https://json.schemastore.org/sarif-2.1.0.json","runs":[]}' > impeccable.sarif
+            exit 0
+          fi
+          set +e
+          npx -y impeccable detect --sarif $files > impeccable.sarif
+          code=$?
+          set -e
+          # 0 = clean, 2 = findings (still uploaded), anything else = a target could not be scanned
+          if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then exit "$code"; fi
+
+      - name: Upload findings to code scanning
+        if: always()
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: impeccable.sarif
+          category: impeccable

@@ -1,0 +1,24 @@
+# Local tool artifacts
+.impeccable/
+.impeccable-*.json
+node_modules/
+
+# Mirrored site media: re-fetch with scripts/mirror.mjs, not worth versioning
+site/_external/**/*.png
+site/_external/**/*.jpg
+site/_external/**/*.jpeg
+site/_external/**/*.webp
+site/_external/**/*.avif
+site/_external/**/*.gif
+site/_external/**/*.svg
+site/_external/**/*.ico
+site/_external/**/*.woff
+site/_external/**/*.woff2
+site/_external/**/*.ttf
+site/_external/**/*.otf
+site/_external/**/*.mp4
+site/_external/**/*.webm
+site/_external/**/*.mov
+
+# Tool output files
+tool-output/

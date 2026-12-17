@@ -1,0 +1,62 @@
+{
+  "id": "colorStyles",
+  "type": "ColorStyleTokenListNode",
+  "$parentId": "sn7IXw6X9",
+  "name": null,
+  "children": [
+    {
+      "id": "e0f0e1a6-20d3-4924-807f-dca3bdc61c57",
+      "type": "ColorStyleTokenNode",
+      "name": "Charcoal",
+      "light": "rgb(17, 17, 19)",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "43cb6b87-9c68-4b94-97fb-88c8b24b04bf",
+      "type": "ColorStyleTokenNode",
+      "name": "Paper",
+      "light": "rgb(247, 247, 249)",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "48742e59-fa66-4eca-b44d-ebc21e2e4d9b",
+      "type": "ColorStyleTokenNode",
+      "name": "Mist",
+      "light": "rgb(255, 255, 255)",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    },
+    {
+      "id": "077cb1fc-baec-45f0-b45d-81cbe467286d",
+      "type": "ColorStyleTokenNode",
+      "name": "Muted",
+      "light": "rgb(107, 107, 115)",
+      "$rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      }
+    }
+  ],
+  "$rect": {
+    "x": 0,
+    "y": 0,
+    "width": 0,
+    "height": 0
+  }
+}

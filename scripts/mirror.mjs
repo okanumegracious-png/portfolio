@@ -1,17 +1,26 @@
 import fs from 'node:fs/promises';
+import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 
 const BASE = 'https://thatguygracious.framer.website';
 const OUT = path.resolve('portfolio/site');
 const CONCURRENCY = 8;
+// Only archive the site itself and Framer's CDN. Third-party scripts and embeds
+// (Google, Instagram, WhatsApp, ...) are noise for a portfolio archive.
+const ALLOWED_HOSTS = new Set([new URL(BASE).host, 'framerusercontent.com']);
+// GitHub rejects files over 100 MB.
+const MAX_BYTES = 95 * 1024 * 1024;
 
 const seen = new Set();
 const queue = [];
-const stats = { downloaded: 0, failed: [], bytes: 0 };
+const stats = { downloaded: 0, skipped: 0, failed: [], bytes: 0 };
 
 function enqueue(url, kind) {
   if (!url || seen.has(url)) return;
   if (!/^https?:/.test(url)) return;
+  let host;
+  try { host = new URL(url).host; } catch { return; }
+  if (!ALLOWED_HOSTS.has(host)) return;
   seen.add(url);
   queue.push({ url, kind });
 }
@@ -22,10 +31,18 @@ async function fetchWithTimeout(url) {
   return res;
 }
 
+function safePath(p) {
+  return p
+    .split('/')
+    .map(seg => seg.replace(/[<>:"|?*\\]/g, '_').replace(/\.+$/, '') || '_')
+    .join('/');
+}
+
 function localPathFor(url) {
   const u = new URL(url);
   let p = decodeURIComponent(u.pathname);
   if (p.endsWith('/') || p === '') p += 'index.html';
+  p = safePath(p);
   if (u.host !== new URL(BASE).host) return path.join(OUT, '_external', u.host, p);
   return path.join(OUT, p);
 }
@@ -68,19 +85,34 @@ async function worker() {
   while (queue.length) {
     const { url, kind } = queue.shift();
     try {
-      const res = await fetchWithTimeout(url);
-      const buf = Buffer.from(await res.arrayBuffer());
       const dest = localPathFor(url);
-      await fs.mkdir(path.dirname(dest), { recursive: true });
-      await fs.writeFile(dest, buf);
-      stats.downloaded++;
-      stats.bytes += buf.length;
-      const ct = res.headers.get('content-type') || '';
-      if (kind === 'html' || kind === 'css' || kind === 'js' || ct.includes('text/html') || ct.includes('text/css') || ct.includes('javascript')) {
-        const text = buf.toString('utf8');
-        const k = ct.includes('text/html') ? 'html' : ct.includes('text/css') ? 'css' : kind === 'html' ? 'html' : kind === 'css' ? 'css' : 'js';
-        extractFromText(text, url, k);
+      let text = null;
+      let k = null;
+      if (existsSync(dest)) {
+        stats.skipped++;
+        if (['html', 'css', 'js'].includes(kind)) {
+          text = readFileSync(dest, 'utf8');
+          k = kind;
+        }
+      } else {
+        const res = await fetchWithTimeout(url);
+        const len = Number(res.headers.get('content-length') || 0);
+        if (len > MAX_BYTES) {
+          stats.failed.push({ url, error: `too large for git (${len} bytes)` });
+          continue;
+        }
+        const buf = Buffer.from(await res.arrayBuffer());
+        await fs.mkdir(path.dirname(dest), { recursive: true });
+        await fs.writeFile(dest, buf);
+        stats.downloaded++;
+        stats.bytes += buf.length;
+        const ct = res.headers.get('content-type') || '';
+        if (kind === 'html' || kind === 'css' || kind === 'js' || /text\/html|text\/css|javascript/.test(ct)) {
+          text = buf.toString('utf8');
+          k = ct.includes('text/html') ? 'html' : ct.includes('text/css') ? 'css' : kind === 'html' ? 'html' : kind === 'css' ? 'css' : 'js';
+        }
       }
+      if (text !== null && k !== null) extractFromText(text, url, k);
     } catch (e) {
       stats.failed.push({ url, error: String(e?.message || e) });
     }

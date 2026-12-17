@@ -21,6 +21,8 @@ const NAMES = {
   'P4YoAnl0o': 'cms/articles',
   'AhZFhlWw9': 'cms/categories',
   'DVEmRlHoh': 'cms/works-and-collateral',
+  'colorStyles': 'tokens/color-styles',
+  'presets': 'tokens/presets',
 };
 
 const outDir = path.resolve('portfolio/snapshot');
@@ -36,9 +38,9 @@ function findEntries(value, acc) {
   } else if (value && typeof value === 'object') {
     if (typeof value.b64 === 'string' && (value.id || value.name)) {
       acc.push({ id: value.id ?? null, name: value.name ?? null, b64: value.b64 });
-    } else if (Object.values(value).every(v => typeof v === 'string') && Object.keys(value).some(k => NAMES[k])) {
+    } else if (Object.values(value).every(v => typeof v === 'string' || v === null) && Object.keys(value).some(k => NAMES[k])) {
       // map of id -> b64 string
-      for (const [k, v] of Object.entries(value)) acc.push({ id: k, name: null, b64: v });
+      for (const [k, v] of Object.entries(value)) if (typeof v === 'string') acc.push({ id: k, name: null, b64: v });
     } else {
       for (const v of Object.values(value)) findEntries(v, acc);
     }
